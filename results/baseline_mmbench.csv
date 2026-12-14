@@ -1,0 +1,1028 @@
+index,category,question,gold,prediction,raw_prediction,correct
+3000575,action_recognition,Какое действие выполняется на этом изображении?,D,,A的运作的 abstrato.,False
+1000964,image_topic,Какова основная тема изображения?,C,A,A.,False
+1001069,image_scene,"Можете определить, в какое время года была сделана фотография?",C,,Please refer to the right side by the,False
+1000642,object_localization,Где находятся две зебры на рисунке?,C,,"tanong, whereververber.",False
+1000896,spatial_relationship,Какой вариант правильно описывает отношение объектов на изображении?,A,,"A ilang Minang angri, A ilang",False
+1000146,function_reasoning,"Основываясь на изображении, какие факторы должна учитывать группа людей с досками для серфинга перед участием в пляжной активности?",B,,a.Dlaczego warto giữtableFuturetableFuturetableFuture,False
+2001574,image_style,К какой категории относится это изображение?,D,,[C],False
+2000576,action_recognition,Какое действие выполняется на этом изображении?,A,,"A,C.",False
+1001483,celebrity_recognition,Что это?,D,,[v],False
+3000676,object_localization,Сколько самолётов видно на этой картинке?,B,,请注意注意注意注意注意注意注意,False
+758,celebrity_recognition,Кто изображен на этой фотографии?,D,A,A.,False
+3000938,function_reasoning,Какова функция демонстрируемого объекта?,D,,A的显示器件器件件,False
+2001846,spatial_relationship,В каком направлении находится Чехия от Средиземного моря?,B,,A的出现会会会的 abstrato,False
+1535,physical_property_reasoning,"Объект, показанный на этом рисунке:",A,,[A],False
+2000947,function_reasoning,Какова функция демонстрируемого объекта?,B,,请注意注意注意器件的改变,False
+3000648,object_localization,В каком направлении этот человек смотрит на изображении?,D,,A remains the image above.,False
+3001535,physical_property_reasoning,"Объект, показанный на этой фигуре:",D,,[A],False
+1000228,attribute_recognition,Какая столица штата Вашингтон?,D,,d.v.v.v.,False
+1001507,object_localization,В каком углу нет тарелок?,A,,A的出现出现出现出现出现出现,False
+2001453,celebrity_recognition,какой это памятник и где он находится?,C,,"**Este era era, гдеcześń",False
+3000510,object_localization,"Какой текст может быть связан с этим изображением, размещённым в Твиттере?",D,,IEnumerator的画面的画面的画面 descrito,False
+2000928,function_reasoning,Какова функция продемонстрированного объекта?,C,,Stay tuned for the right side of the,False
+1000575,action_recognition,Какое действие выполняется на этом изображении?,B,,A的 abstrato.,False
+2000022,image_scene,Какая из этих подписей правильно описывает изображение?,C,A,A.,False
+2001308,attribute_recognition,Какого цвета этот объект?,A,,A的出现出现出现出现出现的,False
+2000434,spatial_relationship,Какой признак есть у муравья-листоеда?,A,,[A],False
+545,image_emotion,Какое чувство изображено на этом снимке?,B,,"да lentement, идудуду可以",False
+3001862,spatial_relationship,В каком направлении находится Китай от Афганистана?,D,,Please send your message to send your message,False
+1001395,identity_reasoning,Какая профессия у людей на этой фотографии?,D,,"A, B, C, и другие",False
+3001743,ocr,Какое действие с дробями представлено этой формулой?,C,,A的画面会产生过渡态,False
+3000115,image_scene,Какая подпись к этому изображению верна?,D,,A的 abstrato abstrato.,False
+1001511,object_localization,В каком углу нет еды?,A,,településtelepüléstelepüléstelepüléstelepüléstelepüléstelepüléstelepülés,False
+3001143,social_relation,Каковы могут быть отношения между двумя людьми на этом изображении?,D,A,A.,False
+1001062,image_scene,Какая погода изображена на картинке?,A,,"A, B, A, A,",False
+254,physical_property_reasoning,Какой из следующих факторов был независимой переменной в этом эксперименте?,B,,"A,C.nan",False
+1756,ocr,Какой особенный день связан с этим постером?,B,,[Image],False
+1000034,action_recognition,Какой из этих вариантов верно описывает это изображение?,B,A,A.,False
+1166,social_relation,Какой может быть связь между двумя людьми на этом изображении?,C,,(Continued),False
+3000529,image_emotion,Какое чувство изображено на этом рисунке?,B,,Please don't block the right side,False
+1001632,structuralized_imagetext_understanding,"Какой код на Python даст результат, показанный на изображении?",C,,"print(""A"")",False
+2000805,image_quality,На каком изображении показан наибольший контраст?,D,,Please don't know your right turn,False
+3001181,social_relation,Какое отношение могут иметь эти люди на этом изображении?,A,,"Estela, который я я я я",False
+410,structuralized_imagetext_understanding,"Судя по таблице, что изобрела Рут Хэндлер?",B,,A.nan,False
+159,identity_reasoning,"Исходя из изображения, какие эмоции может вызвать у зрителей изображение пожилого мужчины, сидящего на скамейке?",A,A,A.,True
+1000217,function_reasoning,"Основываясь на изображении, какое значение для мальчика может иметь объятие с огромным плюшевым мишкой?",B,,[Image],False
+793,image_quality,Какое изображение показывает самый высокий контраст?,A,,Please don't know how to navigate,False
+1000515,image_emotion,"Определите эмоцию, выраженную на этом изображении.",B,C,(C),False
+126,identity_reasoning,"По изображению, какой элемент во внешности женщины больше всего создает впечатление игривости?",B,D,D.,False
+1563,physical_property_reasoning,"Объект, показанный на этой фигуре:",D,,[A],False
+2001531,object_localization,Сколько здесь собак?,D,,"A, A, A, A appears",False
+3001054,image_scene,Что за погода изображена на картинке?,D,,"A,B,C, A,",False
+1001155,social_relation,Какое может быть отношение между двумя людьми на этом изображении?,D,,Please don't block the right side,False
+651,object_localization,"На картинке, в каком направлении смотрит младенец?",A,,[v],False
+1000349,object_localization,Как называется показанная колония?,D,,"Esteya maaaringypeł, который se puede",False
+3001951,nature_relation,"В природе, каковы взаимоотношения между этими двумя существами?",D,,Please nahilalakip nahilalakip nahilalakip nahilalakip nahilalakip nahilalakip nahilalakip,False
+3001144,social_relation,Каковы могут быть отношения между двумя людьми на этом изображении?,D,,Please don't know your image.,False
+3001589,image_style,К какой категории относится это изображение?,A,,Please don't block the image.,False
+1001276,image_quality,Какая картинка более красочная?,B,,请注意注意注意的画面和更,False
+1001254,image_quality,Какое изображение более яркое?,B,,A的出现出现出现出现出现出现,False
+1001485,object_localization,Сколько яблок на изображении? И сколько бананов?,B,,4.,False
+1001195,future_prediction,Что произойдет дальше?,A,,Приветлизация!,False
+3000970,celebrity_recognition,Где это находится?,C,,"```
+```
+```
+```",False
+621,attribute_recognition,Какое движение хочет передать это изображение?,C,,MouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapter,False
+3001871,spatial_relationship,В каком направлении находится Индия от Кыргызстана?,A,,Please note that appears to bevy.,False
+1001837,image_scene,Какой из следующих подписей лучше всего описывает это изображение?,B,,[Image of the image.,False
+2001672,structuralized_imagetext_understanding,Какой код на Python способен сгенерировать содержимое изображения?,C,,"(result)
+print(result)",False
+2000958,image_topic,Какова основная тема изображения?,A,,Please don't know how to come,False
+2001557,physical_property_reasoning,"Объект, показанный на этом рисунке:",B,,"A,B,C的画面画面",False
+1809,image_scene,Какой из следующих подписей лучше всего описывает это изображение?,A,,在音乐的画面中可以被人,False
+2000632,object_localization,Где находится медведь на картинке?,A,,我更关注关注关注关注关注关注,False
+2001424,identity_reasoning,Какая профессия у людей на этой картине?,D,,"Приветствуя manualmente, показываntesis",False
+1001523,object_localization,В каком направлении смотрит собака?,B,,(V),False
+2001332,image_emotion,Какое настроение передает это изображение?,C,,ВSă Nguy Nguy Nguy Nguy Nguy Nguy,False
+2000522,image_emotion,Какая эмоция изображена на этом рисунке?,D,,(V-V-1 🤣🤣,False
+3000562,image_style,Какой художественный стиль представлен на этом изображении?,A,,[v.paint.paint.paint,False
+3001037,future_prediction,Какое основное событие на этом изображении?,B,,A的出现出现出现出现的 abstrato,False
+1174,social_relation,Какова может быть взаимосвязь этих людей на этом изображении?,A,,[1],False
+1013,physical_relation,Что верно?,A,,Please don't know how to come,False
+1001950,nature_relation,"В природе, какова взаимосвязь между этими двумя существами?",B,,településtelepüléstelepüléstelepüléstelepüléstelepüléstelepüléstelepülés,False
+1001407,identity_reasoning,Какова профессия людей на этой фотографии?,D,,[Image],False
+2000550,image_style,Какой основной художественный стиль на этом изображении?,D,,The word is displayed on the image.,False
+3000976,celebrity_recognition,Как называется это здание?,D,,请注意注意您的建议或提供的信息,False
+3001917,action_recognition,Какое человеческое поведение описывает эта картина/фотография?,C,,1.,False
+2001902,action_recognition,Какое человеческое поведение описывает эта картина?,A,,"Приветствия, wretch wretch wretch wretch wretch",False
+1343,image_emotion,Какое настроение передает это изображение?,D,,[Image],False
+1000944,function_reasoning,Какова функция продемонстрированного объекта?,D,,"A, A, B, и,",False
+1000990,celebrity_recognition,Где это находится?,A,,[Image of the image above.,False
+2001324,attribute_recognition,какую эмоцию выражает этот смайлик?,D,,"A.Może conspicua, где вы",False
+3000686,celebrity_recognition,Что изображено на этой картинке?,D,,Please don't block the word that,False
+2001805,image_scene,Какой из следующих подписей лучше всего описывает это изображение?,C,A,A.,False
+1000116,image_scene,Какой вариант является правильной подписью к этому изображению?,B,,A的出现出现的出现出现的,False
+3000503,image_style,"Какой текст может быть связан с этой фотографией, размещенной в Твиттере?",D,,a-a-a-a-,False
+3000591,action_recognition,Какое действие выполняется на этом изображении?,B,,[A],False
+3000819,image_scene,Какая категория сцены лучше всего соответствует этому изображению?,A,,[image],False
+3000779,image_quality,На каком изображении показана наибольшая резкость?,B,,Please don't know how to come,False
+1001843,spatial_relationship,В каком направлении находится Франция в Средиземном море?,A,,A的出现的 abstrato abstratoypeł.,False
+2000138,social_relation,"Основываясь на изображении, что можно предположить о взаимоотношениях между людьми и слоном?",A,,A的组合的组合中包含的,False
+1001147,social_relation,Каковы могут быть отношения между двумя людьми на этом изображении?,B,,Приветствуйте mi.,False
+1000159,identity_reasoning,"Какие эмоции может вызвать у зрителей изображение пожилого мужчины, сидящего на скамейке?",B,A,A.,False
+1000880,social_relation,Какое отношение между людьми на изображении?,A,,"A,A,A,A,",False
+1000768,image_quality,Какая из этих картинок самая яркая?,D,,请注意注意您的建议 nahilalakip nahilalakip nahilalakip,False
+1643,structuralized_imagetext_understanding,"Какой код на Python сгенерирует результат, показанный на изображении?",A,,"print(""Hello my name"")",False
+1001357,image_emotion,Какое настроение передаёт это изображение?,B,,Please nahilalakip nahilalakip nahilalakip nahilalakip nahilalakip nahilalakip nahilalakip,False
+1284,attribute_recognition,Какой формы этот объект?,B,,A remains the one that stands out in,False
+2001814,image_scene,Какой из следующих подписей лучше всего описывает это изображение?,D,,g.,False
+1001117,attribute_comparison,"На этом сравнительном изображении, верхний и нижний модули одного цвета?",C,,A.nan,False
+1785,image_scene,Какая из следующих подписей лучше всего описывает это изображение?,A,A,A.,True
+2000190,function_reasoning,"Основываясь на изображении, чему способствуют большая ванна с джакузи и мраморные столешницы в ванной комнате?",C,,的器件的出现出现的 abstrato,False
+1467,celebrity_recognition,Какой это памятник? И где он находится?,C,,"Leurs manualmente,您可能需要更高级",False
+1000665,object_localization,Сколько людей вы видите на этой картинке?,C,,Please don't tanong.,False
+1200,future_prediction,Что произойдет дальше?,B,,A的出现出现的出现出现的,False
+2000539,image_emotion,Какое чувство изображено на этой картинке?,C,,Please don't know-v-,False
+792,image_quality,Какое изображение самое яркое?,B,,Please don't know how to navigate,False
+3000146,function_reasoning,"Основываясь на изображении, какие факторы должна учитывать группа людей с серфбордами перед участием в своей пляжной активности?",D,,A的提醒提醒你 abstrato.,False
+1001604,image_style,Какой стиль изображен на этой картине?,A,,ilang ilang maaaring maaaring maaaring maaaring maaaring maaaring,False
+1153,social_relation,Какое может быть отношение между двумя людьми на этом изображении?,C,,请注意注意注意注意注意注意注意,False
+2001181,social_relation,Какое отношение могут иметь эти люди на этом изображении?,D,,"Estela, который я я я я",False
+1000977,celebrity_recognition,Как называется этот город?,B,,A的出现出现出现出现出现的,False
+2000067,image_topic,Какая из этих подписей правильно описывает это изображение?,B,,[image],False
+990,celebrity_recognition,Где это находится?,D,,[Image of the image above.,False
+2001868,spatial_relationship,В каком направлении находится Иран от Туркменистана?,D,,Please note that may not-1.,False
+2001835,image_scene,Какая из следующих подписей лучше всего описывает это изображение?,A,,Please don't know how to play,False
+664,object_localization,Сколько компьютерных мониторов на этой картинке?,D,,"a,b,c,d的",False
+2000986,celebrity_recognition,Как называется этот город?,A,,Привет!,False
+204,function_reasoning,"Судя по изображению, в чем люди на пляже находят радость, несмотря на пасмурную погоду?",A,,"A, A, B, B,",False
+646,object_localization,Где находится брокколи на картинке?,C,,Please let me know if you have any,False
+3001837,image_scene,Какая из следующих подписей лучше всего описывает это изображение?,D,,[Image of the image.,False
+457,structuralized_imagetext_understanding,Какое из следующих утверждений описывает жизнь в независимом городе-государстве?,A,,"Приветству Banjarana, и я я",False
+2000902,spatial_relationship,Какой вариант правильно описывает взаимное расположение объектов на изображении?,C,,[C],False
+866,physical_property_reasoning,"На картинке показана сцена реакции пламени. Пожалуйста, выберите металл, который, скорее всего, использовался в этом эксперименте.",A,,"A,A,A,A,",False
+1001214,future_prediction,Что произойдет дальше?,A,,请注意注意您的选择的的 abstrato,False
+1000562,image_style,Какой художественный стиль представлен на этом изображении?,C,,[V-1.v-painting,False
+1001749,ocr,Какова наиболее вероятная цель этого постера?,A,,"Приветли, я я no matter when",False
+961,image_topic,Какова основная тема изображения?,B,,"Приветствия, онлайneickoryickory",False
+2000734,celebrity_recognition,Кто изображен на этом фото?,D,,Приветлизованных фото.,False
+3000197,function_reasoning,"Основываясь на изображении, что представляет инфраструктура транспорта в Лондоне, включая Биг-Бен и транспортные средства?",D,A,A.,False
+1001878,spatial_relationship,В каком направлении находится Перу от Чили?,A,,"Приветствия, где я я manualmente,",False
+2000573,image_style,Какой художественный стиль изображен на картинке?,C,,我需要更关注我的作品的创作,False
+2000560,image_style,Определите художественный стиль этого изображения.,C,,[A],False
+2000422,structuralized_imagetext_understanding,"В Соединенных Штатах действует федеральная система. Исходя из этих определений, какое из следующих утверждений скорее всего будет сделано человеком, живущим при федеральной системе?",B,,A.nan,False
+3000345,object_localization,Как называется показанная колония?,D,,"Esteya maaaring, который может serven",False
+1000539,image_emotion,Какое чувство изображено на этой картинке?,B,,Please don't block the image above,False
+2000306,physical_property_reasoning,Какой раствор имеет более высокую концентрацию зеленых частиц?,B,,A的出现出现出现的 abstrato abstrato,False
+2000440,nature_relation,"Почему кормление потомства во время инкубации во рту может увеличить репродуктивный успех самки тупоголового цихлида? Завершите утверждение ниже, которое отвечает на этот вопрос и наиболее подкреплено текстом.
+Кормление потомства во время инкубации во рту увеличивает шансы на то, что ().",A,,"A, A, A, A,",False
+1592,image_style,К какой категории принадлежит эта картинка?,A,,The image above the left side of the,False
+1001711,function_reasoning,Какова функция показанного объекта?,D,,A的画面可以提供更正的,False
+115,image_scene,Какой из вариантов является правильным описанием этого изображения?,A,,A的描述中和的 abstrato abstrato,False
+2000226,attribute_recognition,Что является столицей Аляски?,B,,"d. menciona el, a-b",False
+1001642,structuralized_imagetext_understanding,"какой код на Python сгенерирует результат, показанный на изображении?",A,,"for x in fruits:
+print(",False
+1001865,spatial_relationship,В каком направлении находится Туркменистан от Кыргызстана?,D,,Please send your message to send your message,False
+1034,future_prediction,Какое главное событие изображено на этом изображении?,C,,Приветлика,False
+2001354,image_emotion,Какое настроение передает это изображение?,D,,A的含义更关注其他选项中,False
+1524,object_localization,в каком направлении смотрит собака?,B,,Приветливно,False
+2001373,image_emotion,Какое настроение передаёт это изображение?,B,,"Привет, wretch wretch wretch wretch wretch wretch",False
+1001033,future_prediction,Что является основным событием на этом изображении?,C,C,(c),True
+1000107,action_recognition,Которая из этих подписей верно описывает это изображение?,D,,[image],False
+3001863,spatial_relationship,В каком направлении находится Китай от Кыргызстана?,D,,"** iyon iyon iyon iyon,XnaXna",False
+1457,celebrity_recognition,Какой это памятник? И где он находится?,A,,Estebanbanbanbanbanbanban,False
+2001370,image_emotion,Какое настроение передает это изображение?,A,,Please don't know howler.,False
+2001199,future_prediction,Что произойдет дальше?,A,,Please note that there is nothing.,False
+3001620,image_style,В каком стиле выполнена эта картина?,D,,Please note that the image above.,False
+1001282,attribute_recognition,Какова форма этого объекта?,B,,ПриветлиtableFuturetableFuturetableFuturetableFuturetableFuturetableFuture,False
+97,image_topic,Какая подпись правильная для этого изображения?,A,A,A.,True
+2000055,image_scene,Какой из вариантов является правильным описанием этого изображения?,B,,Приветствияns,False
+1001847,spatial_relationship,В каком направлении находится Италия в Средиземном море?,A,,A的出现的 abstrato abstratoypeł.,False
+1338,image_emotion,Какое настроение передает это изображение?,A,,"Приветствуйте, идудуду",False
+2001959,nature_relation,Какова природа взаимоотношений между этими двумя существами в природе?,B,,[A],False
+2001966,nature_relation,"В природе, какова взаимосвязь между этими двумя существами?",D,,A的出现出现出现出现的 abstrato,False
+2000656,object_localization,"На картинке, в каком направлении стоит человек в шляпе?",C,,Привет seaborn.,False
+3000556,image_style,Какой стиль представляет это изображение?,C,,A的画面也包含了其他作品,False
+1000021,action_recognition,Какой из вариантов подписи подходит к этому изображению?,C,,请注意你是否需要更关注我的,False
+284,physical_property_reasoning,Подумайте о магнитной силе между магнитами в каждой паре. Какое из следующих утверждений является верным?,C,,A.Może conspicua.,False
+967,celebrity_recognition,Где это находится?,A,,Please don't know the image above,False
+2001399,identity_reasoning,Какая профессия у людей на этом изображении?,D,,"A,B,C, и desconhe",False
+1001570,physical_property_reasoning,"Объект, показанный на этой фигуре:",D,,"A, A, A, иду",False
+3001922,action_recognition,Какое человеческое поведение описано на этой картинке?,D,,的音乐会会场的音乐的,False
+174,function_reasoning,"Судя по изображению, как женщина на картинке защищается от дождя?",A,,"我从 A, I can't",False
+2001536,physical_property_reasoning,"Объект, показанный на этой фигуре:",C,,[A],False
+1000426,attribute_recognition,"Закончите предложение.
+Африканский слон - () наземное животное в мире.",A,,(V),False
+3001363,image_emotion,Какое настроение передает это изображение?,B,,A. Злое,False
+3001966,nature_relation,"В природе, какие взаимоотношения существуют между этими двумя существами?",A,,A的出现出现出现出现的 abstrato,False
+2000801,image_quality,Какое изображение показывает наибольший контраст?,C,,MouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapter,False
+2001025,future_prediction,Какое достижение показано на этом изображении?,B,A,A.,False
+2000166,future_prediction,"Перед тем как мужчина начнет заниматься серфингом, какой важный шаг он должен предпринять для обеспечения своей безопасности?",C,A,A.,False
+988,celebrity_recognition,Как называется этот город?,C,,请注意注意我的建议建议您提供,False
+2001569,physical_property_reasoning,"Объект, показанный на этой диаграмме:",D,,"Приветствия, и may have been created",False
+3000236,attribute_recognition,Какой континент выделен?,C,,"The image is a, which is a",False
+3001488,object_localization,Сколько яблок на изображении? И сколько бананов?,C,,A.0,False
+3001175,social_relation,Каковы могут быть отношения между этими людьми на изображении?,D,,Приветствуja,False
+2000338,physical_relation,"Что могут обменять Дуэйн и Маделин, чтобы каждый получил то, что он хочет?",C,,我需要您提供的建议，谢谢,False
+1564,physical_property_reasoning,"Объект, показанный на этом рисунке:",D,A,A.,False
+3001405,identity_reasoning,Какая профессия у людей на этой картинке?,B,,"Causeway, you can't be",False
+3001924,action_recognition,Какое поведение человека описывает эта картина?,A,,的房间房间的 abstrato.,False
+1882,spatial_relationship,В каком направлении находится Индонезия от Австралии?,D,,"**A-z, A-z",False
+3000512,image_emotion,Какое настроение изображено на этом фото?,B,,Приветлизованная,False
+1000494,structuralized_imagetext_understanding,"Какой текст может быть связан с этим изображением, опубликованным в Twitter?",B,,"- A:
+1.
+-",False
+2001813,image_scene,Какой из следующих подписей лучше всего описывает это изображение?,C,,A的出现会 abstrato,False
+1001325,image_emotion,Какое настроение передает это изображение?,D,,Please don't know how to change,False
+2001005,physical_relation,Что правильно?,C,,[C],False
+3001946,nature_relation,"В природе, какая связь существует между этими двумя существами?",D,,[C],False
+1740,ocr,Какая операция с дробями представлена этой формулой?,A,,"A,A,A,A,",False
+3001076,image_scene,На фотографии изображён горный ландшафт или прибрежный ландшафт?,D,,A的 abstrato.,False
+2000562,image_style,Какой художественный стиль представлен на этом изображении?,D,,[v.paint.paint.paint,False
+3001499,object_localization,В каком углу сок?,C,,[A],False
+3000879,social_relation,Какова взаимосвязь между людьми на изображении?,A,,A的出现出现的出现出现的,False
+1001180,social_relation,Какие отношения могут быть у этих людей на изображении?,C,,"A的 abstrato, чем通常称为 """,False
+3001711,function_reasoning,Какова функция демонстрируемого объекта?,B,,"A的画面是显示的画面,",False
+1001563,physical_property_reasoning,"Объект, показанный на этом рисунке:",D,,[A],False
+2001352,image_emotion,Какое настроение передает это изображение?,A,,A remains the one with the correct answer,False
+1001618,image_style,К какому типу принадлежит это изображение?,A,A,A.,True
+303,physical_property_reasoning,Выберите химическую формулу для этой молекулы.,D,,"P2, where is the image.",False
+2001802,image_scene,Какой из следующих подписей лучше всего описывает это изображение?,D,,A-1.,False
+1000100,action_recognition,Какая подпись к этому изображению правильная?,A,A,A.,True
+1306,attribute_recognition,Какого цвета этот объект?,B,,A的画面会会会会会,False
+3000469,structuralized_imagetext_understanding,Какое из следующих утверждений описывает жизнь в независимом городе-государстве?,D,,请注意我的 abstrato.,False
+1314,attribute_recognition,Какого цвета этот объект?,A,,"Приветствия, и я я я manualmente",False
+1001602,image_style,Какой стиль изображен на этом изображении?,D,,The image above.,False
+1000292,physical_property_reasoning,Подумайте о магнитной силе между магнитами в каждой паре. Какое из следующих утверждений верно?,C,A,A.,False
+3000190,function_reasoning,"Основываясь на изображении, чему способствуют большая джакузи и мраморные столешницы в ванной комнате?",D,,的 abstrato abstrato.,False
+3001907,action_recognition,Какое человеческое поведение описывает эта картина?,D,,...,False
+2000108,image_topic,Какой из вариантов правильно описывает это изображение?,A,,A is a photo.,False
+2001831,image_scene,Какая из следующих подписей лучше всего описывает это изображение?,A,A,A.,True
+3000155,function_reasoning,"На основании изображения, какие меры следует предпринять для благополучия лошади в поле?",D,D,d.,True
+507,celebrity_recognition,"Какой текст может быть ассоциирован с этим изображением, опубликованным в Twitter?",A,A,A.,True
+1000629,object_localization,Примерно какую долю изображения занимает слон на картинке?,A,,"with, it.0.0.",False
+3001397,identity_reasoning,Какая профессия у людей на этой картинке?,B,,[image],False
+3000074,image_scene,Какая подпись к изображению является правильной?,D,,(V1.,False
+3000865,physical_property_reasoning,"Если жидкость на картинке содержит только одно растворенное вещество, что это наиболее вероятно?",C,D,D.,False
+1000267,physical_property_reasoning,Какая часть яблони может вырасти в новое дерево?,B,,[A],False
+285,physical_property_reasoning,Подумайте о магнитной силе между магнитами в каждой паре. Какое из следующих утверждений верно?,A,A,A.,True
+924,attribute_comparison,Какое из следующих утверждений соответствует изображению?,C,B,B.,False
+1000901,spatial_relationship,Какой вариант правильно описывает отношения между объектами на изображении?,B,D,d.,False
+3001941,nature_relation,Каковы взаимоотношения между этими двумя существами в природе?,D,,[C],False
+2000046,image_scene,Какой из следующих вариантов является правильной подписью к этому изображению?,B,,"A的出现出现出现的 abstrato,",False
+100,action_recognition,Какой из этих вариантов является правильной подписью к этому изображению?,D,A,A.,False
+3000633,object_localization,Приблизительно какая часть изображения занята человеком на этом изображении?,D,,A.0.0.0,False
+3001579,image_style,К какой категории относится это изображение?,B,,[A],False
+78,image_scene,Какой из этих подписей правильно описывает данное изображение?,D,,Please don't be careful with the,False
+1696,function_reasoning,Какая функция у демонстрируемого объекта?,D,,településtelepüléstelepüléstelepüléstelepüléstelepüléstelepüléstelepülés,False
+1680,structuralized_imagetext_understanding,Какой код на Python может генерировать содержимое изображения?,A,,"A, B, C, D,",False
+1001144,social_relation,Какое может быть отношение между двумя людьми на этом изображении?,B,,Please don't know your image.,False
+2001707,function_reasoning,Какова функция показанного объекта?,A,,"Приветликуйте, чтобы получить информацию",False
+3000078,image_scene,Какой из вариантов является правильным описанием этого изображения?,C,,Please don't be careful with the,False
+1083,image_scene,На картинке изображен горный ландшафт или прибрежный ландшафт?,C,,"A,C的出现出现的 abstrato",False
+642,object_localization,Где находятся две зебры на картинке?,B,,"tanong, whereververber.",False
+2000312,physical_property_reasoning,Какая раствор имеет более высокую концентрацию розовых частиц?,B,,A的出现出现出现出现的 abstrato,False
+818,image_scene,Какой категории сцены лучше всего соответствует это изображение?,C,A,A.,False
+2001749,ocr,Какова наиболее вероятная цель этого плаката?,B,,"Приветли, я я no matter when",False
+1758,ocr,"Площадь какой фигуры можно рассчитать, используя формулу, показанную на этом изображении?",C,,A的画面可以提供更正的,False
+3001603,image_style,Какой стиль изображен на этом изображении?,B,,A的含义可以改变颜色 Jusqu',False
+1001211,future_prediction,Что произойдет дальше?,C,,"**A**
+**A**",False
+1001397,identity_reasoning,Какая профессия у людей на этой картинке?,D,,[image],False
+2000292,physical_property_reasoning,Подумайте о магнитной силе между магнитами в каждой паре. Какое из следующих утверждений верно?,A,A,A.,True
+107,action_recognition,Какой из вариантов является правильным описанием этого изображения?,C,,[image],False
+826,image_scene,Какой категории сцены лучше всего соответствует это изображение?,C,,Please don't know how to make,False
+2000835,nature_relation,Каковы природные взаимоотношения этих животных?,A,,A的出现出现出现出现出现出现,False
+1001041,image_scene,Какой тип среды изображен на картинке?,B,,请注意您的建议和 B.,False
+2001553,physical_property_reasoning,"Газ, показанный на этой схеме:",C,,A的出现出现的画面中的一部分,False
+1001256,image_quality,Какая картинка более яркая?,B,A,A,False
+1001534,object_localization,Сколько здесь собак?,D,,"Líneas se puede usarán, возможно",False
+2001714,function_reasoning,Какова функция продемонстрированного объекта?,D,,"A, A, A, A,",False
+2000654,object_localization,На картинке в каком направлении смотрит мужчина?,D,,A的出现出现出现出现的 abstrato,False
+346,object_localization,Как называется показанная колония?,D,,"Приветствия, где вы вы вы вы",False
+2000030,image_scene,Какой из вариантов правильно описывает это изображение?,C,,[image],False
+1001040,image_scene,Какой тип окружающей среды изображен на картинке?,B,,可以的出现出现出现出现出现出现,False
+1925,action_recognition,Какое человеческое поведение описывает эта картинка?,A,,"tanong, и я я no matter how",False
+1000795,image_quality,На каком изображении наибольшая резкость?,B,,Please don't know your right side,False
+804,image_quality,Какое изображение является самым ярким?,A,,Please don't know your image.,False
+508,spatial_relationship,"Какой текст может быть связан с этим изображением, опубликованным в твиттере?",A,,**D.,False
+3000205,function_reasoning,"Исходя из описания, как люди на изображения взаимодействуют с игрой?",D,,的器件器像像像像,False
+2000675,object_localization,Сколько кошек видно на этой картинке?,D,,A的出现出现出现的 abstrato abstrato,False
+510,object_localization,"Какой текст может быть связан с этим изображением, размещенным в Twitter?",A,,"Este imagen:
+- Constriants",False
+3001515,object_localization,Сколько пончиков на картинке?,D,,B的出现出现出现出现出现出现,False
+3001750,ocr,Какова наиболее вероятная цель этого плаката?,A,,"Estebanbanca, иду는",False
+3001454,celebrity_recognition,Что это за достопримечательность? И где она находится?,A,,"A,A,B,C,",False
+2000323,physical_relation,"Что могут обменять Дженни и Оливия, чтобы обе получили то, что хотят?",C,,我更关注我的意思是我更的,False
+1001738,ocr,Какова наиболее вероятная цель этого плаката?,C,,"A, I don't know how",False
+589,action_recognition,Какое действие выполняется на этом изображении?,D,,A. 🤣🤣,False
+2000199,function_reasoning,"Основываясь на изображении, в чем преимущество занятий скейтбордингом в помещении по сравнению с занятиями на улице?",C,C,(C),True
+1500,object_localization,Сколько бананов на изображении?,B,,B的出现出现的出现出现的,False
+1857,spatial_relationship,В каком направлении находится Китай от Монголии?,B,,Please don't know your first one,False
+1001785,image_scene,Какой из следующих подписей лучше всего описывает это изображение?,B,A,A.,False
+1000352,object_localization,Как называется показанная колония?,B,,"Esteya maaaringypełni, который muestra",False
+3001308,attribute_recognition,Какого цвета этот объект?,B,,A的出现出现出现出现出现的,False
+146,function_reasoning,"Основываясь на изображении, какие факторы должны учесть люди с досками для серфинга перед тем, как заняться своей деятельностью на пляже?",A,,a.m.m.m.,False
+1714,function_reasoning,Какова функция продемонстрированного объекта?,B,,"A, A, A, A,",False
+2001526,object_localization,Где находится кошка?,B,,请注意其他选项的选项选项选项,False
+3001693,function_reasoning,Какова функция продемонстрированного объекта?,D,,"Please don't block the word """,False
+2000783,image_quality,На каком изображении наибольшая резкость?,A,,Please note that there is nothing is coming,False
+1561,physical_property_reasoning,"Объект, показанный на этом рисунке:",D,,"Este imagen showcases a, where the image",False
+2001097,attribute_comparison,Две ручки на рисунке одного размера?,A,,Приветликуя quaisquer que no matter,False
+2000498,celebrity_recognition,"Какой текст может быть сопоставлен с этим изображением, опубликованным в твиттере",C,,"**A:
+1.",False
+149,attribute_recognition,"Исходя из изображения, что создает беспорядок и неорганизованный вид в углу кухни?",B,,的音乐的音乐会会场，,False
+1001426,celebrity_recognition,Кто этот человек?,C,D,D.,False
+2000782,image_quality,На каком изображении показана наибольшая яркость цветов?,A,,[A],False
+3001531,object_localization,Сколько здесь собак?,A,,"A, A, A, A appears",False
+3001006,physical_relation,Где женщина?,D,,A的含义是错误信息的错误,False
+2000349,object_localization,Как называется изображенная колония?,A,,"Esteya maaaringypeł, который se puede",False
+2001695,function_reasoning,Какова функция продемонстрированного объекта?,A,,Please don't know how to navigate,False
+1749,ocr,Какова наиболее вероятная цель этого плаката?,D,,[A],False
+3001516,object_localization,В какую сторону откушен пончик?,D,,1.,False
+1000931,function_reasoning,Какова функция продемонстрированного объекта?,A,,"A, A, A, A,",False
+1288,attribute_recognition,Какую форму имеет этот объект?,C,,"A, A, A, A,",False
+2001116,attribute_comparison,На этом сравнительном изображении левые и правые модули одной формы?,C,,Привет!,False
+2001688,function_reasoning,Какова функция продемонстрированного объекта?,B,,Please don't blockaded by the,False
+1001660,structuralized_imagetext_understanding,Какой код на Python может сгенерировать содержимое изображения?,C,,其他部分的代码，请注意，,False
+1001979,nature_relation,"В природе, какова взаимосвязь между этими двумя существами?",C,,"A, A, B, A,",False
+2001056,image_scene,Какая погода изображена на картинке?,D,,A的出现会会会更关注,False
+2000088,image_scene,Какой из вариантов правильно описывает это изображение?,C,,A的 abstrato.,False
+1405,identity_reasoning,Какая профессия у людей на этой картинке?,C,,"Causeway, you can't be",False
+3000082,image_scene,Какой вариант является правильной подписью к этому изображению?,D,,A的字句的出现出现出现,False
+1158,social_relation,Какое может быть отношение между двумя людьми на этом изображении?,B,A,A.,False
+2001226,future_prediction,Что произойдет дальше?,C,,A的 abstrato.,False
+1001940,nature_relation,Какова природа отношений между этими двумя существами?,B,,[A],False
+1361,image_emotion,Какое настроение передает это изображение?,A,,请注意注意注意的 abstrato.,False
+629,object_localization,Какую приблизительно долю изображения занимает слон?,D,,"with, it.0.0.",False
+1001004,physical_relation,Где находится овца?,C,,[Image],False
+1569,physical_property_reasoning,"Объект, показанный на этой фигуре:",D,,"Приветствия, и may have been created",False
+3000646,object_localization,Где на картинке находится брокколи?,B,,Please let me know if you have any,False
+1001420,identity_reasoning,Какая профессия у людей на этой картинке?,D,,A.radio,False
+1420,identity_reasoning,Какая профессия у людей на этой фотографии?,C,,A.radio,False
+3000523,image_emotion,Какое чувство изображено на этом рисунке?,A,,"Приветствия, где kategorized with the",False
+3001781,image_scene,Какая из следующих подписей лучше всего описывает это изображение?,D,,"A, A, A, и may",False
+1953,nature_relation,"В природе, какова связь между этими двумя существами?",B,,A的出现出现出现的出现出现,False
+880,social_relation,Каково отношение между людьми на изображении?,D,,"A,A,A,A,",False
+382,physical_property_reasoning,"Основываясь на тексте, какое из следующих утверждений делает миграцию странствующего голубя особенным событием?",D,,"A/C, иду는.",False
+1001517,object_localization,Сколько шоколадных пончиков-«малышей» тут?,D,,A.4,False
+1603,image_style,Какой стиль изображен на этом изображении?,C,,A的含义可以考虑各种风格的,False
+1001311,attribute_recognition,Какого цвета этот объект?,A,,请注意注意注意注意注意注意一下,False
+1000153,action_recognition,"Опираясь на изображение, что означает взаимодействие между кошкой и собакой для их взаимоотношений?",B,A,A.,False
+2000101,image_topic,Какая из этих подписей правильно описывает это изображение?,D,A,A.,False
+2000672,object_localization,Сколько грузовиков на этом фото?,C,,"A, B, C, A,",False
+1927,action_recognition,Какой вид человеческого поведения описывается на этой картинке?,B,,(V),False
+1001683,function_reasoning,Какова функция продемонстрированного объекта?,D,,The image may contain a few times before,False
+965,image_topic,Какова главная тема изображения?,B,,[Image of the left image.,False
+1000223,attribute_recognition,Какой из этих штатов находится дальше всего на восток?,D,,Please don't be careful with you,False
+1889,spatial_relationship,В каком направлении находится Замбия от Мадагаскара?,D,,"**C**的 abstrato, и manualmente",False
+2001327,image_emotion,Какое настроение передает это изображение?,B,,[image],False
+1362,image_emotion,Какое настроение передает это изображение?,D,,"geralmente, A, B, C,",False
+1333,image_emotion,Какое настроение передает это изображение?,B,,Please don't leave the right side,False
+3001986,nature_relation,Каково взаимодействие между этими двумя существами в природе?,D,,可以考虑考虑考虑器别别别,False
+1000534,image_emotion,Какая эмоция изображена на этой картинке?,C,A,A.,False
+1000576,action_recognition,Какое действие выполняется на этом изображении?,D,,"A,C.",False
+1000887,social_relation,Каковы взаимоотношения между людьми на изображении?,A,A,A.,True
+3001875,spatial_relationship,В каком направлении находится Чили от Уругвая?,B,,"Приветствия, где я я manualmente,",False
+927,attribute_comparison,Какое из следующих утверждений соответствует изображению?,C,,"A, B, C, D,",False
+1000364,attribute_recognition,Пластик это минерал?,A,,A的结构可以提供不同的构图,False
+3000559,image_style,Этот образец соответствует какому стилю?,B,,A maaaring remains to bevy.,False
+1345,image_emotion,Какое настроение передает это изображение?,C,,[C],False
+835,nature_relation,Каков характер взаимоотношений этих животных?,B,,Please note that appears in the right side,False
+2000667,object_localization,Сколько людей на этой картинке?,A,,A.o.,False
+1001576,image_style,К какой категории относится это изображение?,C,,"A, A, A, A,",False
+904,spatial_relationship,Какой вариант правильно описывает взаиморасположение объектов на изображении?,B,C,(C),False
+1001518,object_localization,где находится собака?,A,,Estebanbanbanbanbanbanban,False
+3001384,identity_reasoning,Какова профессия людей на этой картинке?,A,,Привет!,False
+1665,structuralized_imagetext_understanding,Какой код на Python может сгенерировать содержимое изображения?,C,,print(1000),False
+2001325,image_emotion,Какое настроение передает это изображение?,A,,Please don't know how to change,False
+3001639,structuralized_imagetext_understanding,"Какой код на Python сгенерирует результат, показанный на изображении?",D,,"A.fruits = [""apple"", """,False
+1452,celebrity_recognition,Кто этот человек?,D,,A的 abstrato,False
+901,spatial_relationship,Какой вариант правильно описывает положение объектов на изображении?,A,D,d.,False
+1497,object_localization,В каком углу нет фруктов?,A,,"Приветствия, A, B, и",False
+1001290,attribute_recognition,Какой формы этот объект?,A,,请注意注意注意注意注意注意注意,False
+1000620,attribute_recognition,Какое движение хочет передать это изображение?,D,,"Приветствия, wretch wretch wretch wretch wretch",False
+958,image_topic,Какая основная тема изображения?,C,,Please don't know how to come,False
+2001346,image_emotion,Какое настроение передает это изображение?,C,,"Esteya,ictured here.",False
+3001442,celebrity_recognition,Кто этот человек?,A,,Приветлиzer,False
+3001459,celebrity_recognition,какой это памятник? и где он находится?,B,,IEnumerator Causes causes that can't be,False
+1480,celebrity_recognition,Что это?,D,,"Este es una mezcla de color verde,",False
+1001424,identity_reasoning,Какая профессия у людей на этой фотографии?,C,,Приветствуйте aeg.,False
+3000348,object_localization,Как называется показанная колония?,A,,Esteya的 abstrato abstratoypeł은 iyon,False
+3001407,identity_reasoning,Какова профессия людей на этой картине?,B,,Please don't know how to make,False
+2001580,image_style,К какой категории относится это изображение?,B,,Este imagen se puede encontrar en el cuadro,False
+1001573,image_style,К какой категории относится это изображение?,B,,"This image could be a, which one",False
+1824,image_scene,Какая из следующих подписей лучше всего описывает это изображение?,D,,"Este can't be_n,",False
+1001745,ocr,Что хочет выразить эта картинка?,C,,[A],False
+3001179,social_relation,Какое отношение эти люди могут иметь друг к другу на этой картинке?,A,,"A tanong maaaring maaaring, который aún no",False
+92,image_topic,Какой из этих вариантов является правильной подписью к этому изображению?,C,,A的创作的轮转转盘,False
+3000791,image_quality,На каком изображении самая высокая резкость?,A,,[A],False
+3001755,ocr,С каким особым днем связан этот плакат?,B,,"[Image: Day: Day, you",False
+3001536,physical_property_reasoning,"Объект, показанный на этом рисунке:",D,,[A],False
+889,spatial_relationship,Какой вариант правильно описывает взаимное расположение объектов на изображении?,C,,"A, I don't know how",False
+1514,object_localization,Где находится клубничный торт?,B,,Please don't blockadedda.,False
+3000569,image_style,Какой художественный стиль очевиден на этом изображении?,B,,请注意注意注意注意注意注意器,False
+3000818,image_scene,Какая категория сцены лучше всего соответствует этому изображению?,B,A,A.,False
+1666,structuralized_imagetext_understanding,Какой код на Python может сгенерировать содержимое изображения?,A,,print(2:5.,False
+2001471,celebrity_recognition,Что это за достопримечательность и где она находится?,A,,A的房间的画面也 adequado.,False
+1451,celebrity_recognition,Кто этот человек?,C,,Please don't know the correct answer,False
+3001313,attribute_recognition,Какого цвета этот объект?,D,,Please don't know how to get,False
+1495,object_localization,В каком углу находится яблоко?,C,,Please note that the correct answer.,False
+3001851,spatial_relationship,В каком направлении находится Украина в Черном море?,D,,A的 abstrato abstrato.,False
+3001632,structuralized_imagetext_understanding,"какой код на Python сгенерирует результат, показанный на изображении?",A,,"print(""Five is greater than two!"")",False
+1000069,image_scene,Какой из вариантов является правильным описанием этого изображения?,C,,Please don't know how to come,False
+138,social_relation,"Судя по изображению, что можно сказать об отношениях между людьми и слоном?",C,,A的组合可以提供器件的,False
+3001428,celebrity_recognition,Кто этот человек?,C,,"Estebanbanbanc, и я",False
+1000182,function_reasoning,Что демонстрирует прыжок скейтбордиста с городской скамейки на изображении?,D,A,A.,False
+1319,attribute_recognition,Какого цвета этот предмет?,D,,A的红色和 B的变体,False
+3000228,attribute_recognition,Какая столица штата Вашингтон?,B,,d.municipimunicipimunicipimunicipimunicipimunicipi,False
+1056,image_scene,Какая погода изображена на картинке?,B,,Приветлизация?,False
+1000982,celebrity_recognition,Где это?,B,,B-B-B-1.,False
+1000816,image_scene,Какая категория сцены лучше всего соответствует этому изображению?,C,,tanong.,False
+2000045,image_scene,Какой вариант является правильным описанием этого изображения?,D,,Estebanbanbanbanbanbanban,False
+215,attribute_recognition,"Исходя из изображения, какую атмосферу предполагает обстановка для ужина, описанная в описании?",C,,[A],False
+1001369,image_emotion,Какое настроение передает это изображение?,D,,"desejamos algo algo algo, который может",False
+3001965,nature_relation,"В природе, какое отношение между этими двумя существами?",A,,[A],False
+3001154,social_relation,Какими могут быть отношения между двумя людьми на этом изображении?,B,,(V),False
+1001381,identity_reasoning,Какова профессия людей слева?,D,,A的制制制制制制,False
+3000964,image_topic,Что является главной темой изображения?,A,A,A.,True
+1001300,attribute_recognition,Какой формы этот объект?,A,A,A.,True
+1000097,image_topic,Какой вариант является правильным описанием этого изображения?,B,A,A.,False
+1001688,function_reasoning,Какова функция демонстрируемого объекта?,A,,Please don't blockaded by the,False
+1000637,object_localization,Примерно сколько места на картине занимают два человека на скамейке?,C,,A的出现出现出现出现出现出现,False
+3001882,spatial_relationship,В каком направлении находится Индонезия от Австралии?,C,,"**A-z, A-z",False
+2001657,structuralized_imagetext_understanding,Какой код на Python может сгенерировать содержимое изображения?,C,,"combined_string = ""Hello"", """,False
+3001816,image_scene,Какой из следующих подписей лучше всего описывает это изображение?,C,,A 是个体化的画面上,False
+2001362,image_emotion,Какое настроение передает это изображение?,B,,"geralmente, A, B, C,",False
+3000108,image_topic,Какой из этих вариантов является правильной подписью к этому изображению?,B,,...,False
+2001892,action_recognition,Какое человеческое поведение описывает эта картинка?,A,,ilang ilang ilang ilang.,False
+3000162,function_reasoning,"На изображении, что символизирует рукопожатие между двумя мужчинами?",D,,"```
+```
+```
+```",False
+2001391,identity_reasoning,Какая профессия у людей на этой картине?,B,,[Image],False
+3000811,image_scene,Какой категории сцен лучше всего соответствует это изображение?,A,,A的出现出现的选项可以被,False
+1001730,function_reasoning,Какова функция демонстрируемого объекта?,A,,"Приветлиze, идуюю",False
+1000827,image_scene,Какая категория сцены лучше всего соответствует этому изображению?,A,,A vicenda vicenda.,False
+3001297,attribute_recognition,Какой формы этот объект?,B,,[image],False
+3001843,spatial_relationship,В каком направлении от Средиземного моря находится Франция?,C,,A的出现会会会的 abstrato,False
+1000308,physical_property_reasoning,"Дополните текст, чтобы описать диаграмму.
+Частицы растворенного вещества двигались в обоих направлениях через проницаемую мембрану. Но больше частиц растворенного вещества перемещалось через мембрану (). Когда концентрация на обеих сторонах стала равной, частицы достигли равновесия.",B,,**A.nan,False
+3001957,nature_relation,"В природе, какова связь между этими двумя существами?",C,,A. Пожарические отношения,False
+1897,action_recognition,Какое человеческое поведение описано на этой картинке?,B,,"Приветствия, и manualmente.",False
+905,spatial_relationship,Какой вариант правильно описывает взаимное расположение объектов на изображении?,C,,Please don't blockaded with the,False
+3000816,image_scene,Какая категория сцены лучше всего соответствует этому изображению?,A,,tanong.,False
+1354,image_emotion,Какое настроение передает это изображение?,B,,A的含义更关注其他选项的,False
+1075,image_scene,"Можете ли вы определить сезон, в который была сделана фотография?",D,,V-V-V-V-,False
+1001774,structuralized_imagetext_understanding,"Эта картинка показывает план уроков Майка. Можете ли вы сказать, когда Майк должен учить биологию в среду?",A,,A-11:30-,False
+1000927,attribute_comparison,Какое из следующих утверждений соответствует изображению?,D,,"A, B, C, D,",False
+1001403,identity_reasoning,Какая профессия у людей на этом изображении?,B,,"The word ""A"" manualmente, which",False
+1182,social_relation,Каковы могут быть отношения между двумя людьми на этом изображении?,A,,"A,A,A, A,",False
+1612,image_style,К какой категории относится это изображение?,B,,"A, B, A, B,",False
+3001505,object_localization,Сколько видов фруктов изображено на картинке?,B,,可以考虑考虑其他选项的变更的,False
+1001703,function_reasoning,Какова функция продемонстрированного объекта?,D,,请注意注意 注意 注意 注意 注意 注意,False
+2001882,spatial_relationship,В каком направлении находится Индонезия от Австралии?,B,,"**A-z, A-z",False
+2001182,social_relation,Какова может быть связь между двумя людьми на этом изображении?,C,,"A, иду는部分部分的",False
+2000511,object_localization,"Какой текст может быть связан с этим изображением, опубликованным в Twitter?",C,,"[A, [A]",False
+1900,action_recognition,Какое человеческое поведение описывает эта картина?,A,,请注意你的音乐的音乐会会,False
+2001568,physical_property_reasoning,"Объект, показанный на этой фигуре:",D,A,A.,False
+151,function_reasoning,"Основываясь на изображении, какие преимущества для здоровья может дать прием пищи, описанной на изображении?",B,,请注意我的建议建议您提供提供,False
+2001612,image_style,К какой категории относится это изображение?,D,A,A.,False
+833,nature_relation,Каковы природные отношения между этими животными?,A,,[Image],False
+2001464,celebrity_recognition,Что это за достопримечательность? И где она находится?,B,,我更正正面的调整调整器,False
+2000926,attribute_comparison,Какое из следующих утверждений соответствует изображению?,C,,The image is the one that is shown,False
+3001727,function_reasoning,Какова функция продемонстрированного объекта?,D,,Please refer to the right side of the,False
+1001858,spatial_relationship,В каком направлении находится Китай от Японии?,D,,Please don't know your first one,False
+3001982,nature_relation,"В природе, какова связь между этими двумя существами?",D,C,(c),False
+3001327,image_emotion,Какое настроение передает это изображение?,C,,[Image of the image],False
+1000088,image_scene,Какой из этих вариантов является правильной подписью к изображению?,B,,A的出现出现的 abstrato abstrato.,False
+3000553,image_style,Каков стиль этого изображения?,A,,"A, A, A, and D",False
+2001913,action_recognition,Какое человеческое поведение описывает эта картина?,C,,"请请注意我的 abstrato, показыва",False
+1863,spatial_relationship,В каком направлении находится Китай относительно Кыргызстана?,A,,Please note that appears to bevy.,False
+2001422,identity_reasoning,Кто по профессии люди на этом изображении?,A,,Please provide the correct answer.,False
+3001783,image_scene,Какой из следующих подписей лучше всего описывает это изображение?,B,,Please don't know how.,False
+1808,image_scene,Какая из следующих подписей лучше всего описывает это изображение?,D,,"Приветлизованных Oyun Oyun, где",False
+1363,image_emotion,Какое настроение передает это изображение?,C,,A. Гнев,False
+2001670,structuralized_imagetext_understanding,Какой код на Python может сгенерировать содержимое изображения?,D,,A. import re.group(1,False
+2001047,image_scene,Какой тип окружающей среды изображен на картинке?,A,,Приветствуя tu.,False
+1000151,function_reasoning,"Основываясь на изображении, какие есть преимущества для здоровья от употребления блюда, описанного на картинке?",C,,Please don't beelvenven,False
+1334,image_emotion,Какое настроение передает это изображение?,A,,Приветлизы,False
+1470,celebrity_recognition,что это за достопримечательность? и где она находится?,B,,[A],False
+1001334,image_emotion,Какое настроение передаёт это изображение?,B,,Приветлизы,False
+1000659,object_localization,Сколько жирафов на этом фото?,B,A,A.,False
+2001684,function_reasoning,Какая функция у продемонстрированного объекта?,B,,Приветлизация,False
+2000352,object_localization,Как называется показанная колония?,C,,"Esteya maaaring, это maaaring, который",False
+1000285,physical_property_reasoning,Подумайте о магнитной силе между магнитами в каждой паре. Какое из следующих утверждений является правильным?,B,,A.nan,False
+1499,object_localization,В каком углу сок?,D,,[A],False
+1000845,nature_relation,Каковы природные взаимоотношения этих животных?,A,,"Приветствуaciones, где есть una imagen",False
+3000588,action_recognition,Какое действие выполняется на этом изображении?,B,,Я неверной með.,False
+1311,attribute_recognition,Какого цвета этот объект?,D,,请注意注意注意注意注意注意器,False
+3001880,spatial_relationship,В каком направлении находится Новая Зеландия от Австралии?,B,,"**A-z, A-z",False
+1001816,image_scene,Какая из следующих подписей лучше всего описывает это изображение?,A,,A 是个体化的画面上,False
+3000465,structuralized_imagetext_understanding,Сколько лет прошло между подписанием Версальского договора и началом Второй мировой войны в Европе?,A,,A.23,False
+1410,identity_reasoning,Какова профессия людей на этой фотографии?,D,,我需要你更关注关注关注关注,False
+853,identity_reasoning,Какая работа наиболее вероятна для человека на изображении?,C,,"Вместе сририри, который",False
+1815,image_scene,Какой из следующих подписей лучше всего описывает данное изображение?,C,,A-B的出现出现出现出现,False
+3001065,image_scene,"Можете ли вы определить сезон, в который была сделана фотография?",D,,1.,False
+3000796,image_quality,Какое изображение самое яркое?,A,A,A.,True
+2001037,future_prediction,Что происходит на этой картинке?,A,,A的出现出现出现出现出现出现,False
+1370,image_emotion,Какое настроение передает это изображение?,C,,Please don't know howler.,False
+2001689,function_reasoning,Какова функция демонстрируемого предмета?,C,,"Please note that the word ""A""",False
+2001800,image_scene,Какой из следующих заголовков лучше всего описывает это изображение?,B,,"Приветствия, где есть algo algo algo",False
+256,physical_property_reasoning,Что из перечисленного могло бы показать испытание Девина?,A,,"A, A, B, C,",False
+1001251,image_quality,Какое изображение более яркое?,B,,请注意其他选项的选项选项选项,False
+2001811,image_scene,Какой из следующих подписей лучше всего описывает это изображение?,A,A,A.,True
+2001409,identity_reasoning,Какова профессия людей на этой фотографии?,A,,Please don't block.,False
+661,object_localization,Сколько объектов на этой картинке?,A,,"A, A, A, иду",False
+2000904,spatial_relationship,Какой вариант правильно описывает отношение объектов на изображении?,D,,(V),False
+1001925,action_recognition,Какое человеческое поведение описывает эта картина?,B,,"tanong, ини, ини,",False
+2001602,image_style,Какой стиль изображен на этом рисунке?,A,,The image above.,False
+1000909,attribute_comparison,Какая из следующих фраз соответствует изображению?,B,,"A, B, C, A,",False
+1000712,ocr,Извлечь текст с изображения,D,,Please refer to the correct answer.,False
+3001754,ocr,С каким особым днем связан этот плакат?,C,A,A.,False
+1001866,spatial_relationship,В каком направлении от Афганистана находится Туркменистан?,A,,Please send your message to send your message,False
+1962,nature_relation,"В природе, какая связь между этими двумя существами?",D,,"A, A, A appears to be",False
+2001150,social_relation,Как могут быть связаны два человека на этой фотографии?,D,,[Image of the right side of the,False
+3001773,structuralized_imagetext_understanding,"На этом рисунке показано домашнее задание Анны на каждый будний день. Можете сказать, что Анна должна делать во вторник?",B,,[A],False
+2001170,social_relation,Каковы могут быть отношения между двумя людьми на этом изображении?,C,A,A.,False
+902,spatial_relationship,Какой вариант правильно описывает взаимное расположение объектов на изображении?,A,,[C],False
+3000022,image_scene,Какой из вариантов является правильным описанием этого изображения?,D,A,A.,False
+2001798,image_scene,Какой из следующих подписей лучше всего описывает это изображение?,D,,Приветствия,False
+2000685,celebrity_recognition,Что изображено на этой картинке?,C,A,A,False
+1130,attribute_comparison,"На этой картинке, попугаи одного цвета?",B,,d.unclear information may not be,False
+471,structuralized_imagetext_understanding,"Исходя из временной шкалы, какое из следующих утверждений является верным?",A,,**A.,False
+1001377,identity_reasoning,Какая профессия у людей на этой картинке?,D,,"A, A, B, C remains",False
+2001519,object_localization,Где кошка?,D,,Please let me know if you have any,False
+2001117,attribute_comparison,На этом сравнительном рисунке верхний и нижний модули одного цвета?,A,,A.nan,False
+3001377,identity_reasoning,Какая профессия у людей на этой картинке?,B,,"A, A, B, C remains",False
+3000962,image_topic,Какая главная тема изображение?,B,,"Некоторыяя, вы можете предпо",False
+2000648,object_localization,"На изображении, в каком направлении смотрит этот человек?",C,,A remains the image above.,False
+427,nature_relation,"Почему воспитание детенышей совместно с другими львицами в прайде может увеличить репродуктивный успех африканской львицы? Завершите утверждение ниже, которое отвечает на этот вопрос и лучше всего подкреплено текстом.
+Воспитание детенышей с другими львицами в прайде увеличивает шансы на то, что ().",B,,A的出现出现出现时，我,False
+2000848,identity_reasoning,"Какую работу, скорее всего, выполняет человек на изображении?",C,,(c) 🤣🤣,False
+2001765,ocr,"Объем какого объекта можно рассчитать по формуле, изображенной на рисунке?",A,C,C.,False
+559,image_style,Этот изображение является примером какого стиля?,C,,Please note that the image is not the,False
+3000979,celebrity_recognition,Где это?,C,,...,False
+2000792,image_quality,Какая картинка самая яркая?,D,,Please don't know your image above,False
+2000210,function_reasoning,"Основываясь на изображении, что символизирует контраст между традиционным облачением монаха и использованием мобильного телефона?",C,,"A iyon iyon, where you can siyang",False
+2000155,function_reasoning,"На основании изображения, какие меры необходимо принять для благополучия лошади на поле?",C,D,d.,False
+2000832,nature_relation,Каковы природные отношения между этими животными?,C,,请注意我的建议请注意我的选择,False
+3001392,identity_reasoning,Какая профессия у людей на этой картинке?,C,,(v) stazione stazione stazione stazione stazione,False
+837,nature_relation,Какова природа взаимоотношений этих животных?,B,,A is it is it is it is,False
+796,image_quality,Какое изображение является самым ярким?,B,A,A.,False
+1001267,image_quality,На каком изображении больше цветов?,A,,Приветству nahilalakip nahilalakip nahilalakip nahilalakip nahilalakip nahilalakip,False
+1479,celebrity_recognition,Что это?,C,,Neden?,False
+2001554,physical_property_reasoning,"Объект, показанный на этой фигуре:",B,A,A.,False
+3001523,object_localization,В каком направлении смотрит собака?,D,,(V),False
+1001078,image_scene,Эта картина изображает горный пейзаж или прибрежный пейзаж?,B,,[A]的 abstrato abstrato.,False
+2000319,attribute_comparison,Какая из растворов имеет более высокую концентрацию синих частиц?,A,,A.nan,False
+1001209,future_prediction,Что будет дальше?,B,A,A.,False
+1000994,celebrity_recognition,Где это находится?,A,,**Este aproximado por encima de la,False
+2000202,function_reasoning,"Исходя из изображения, какова возможная причина почти пустой миски?",C,,[A],False
+693,celebrity_recognition,Что изображено на этой картинке?,B,,Please note that the correct answer.,False
+1000587,action_recognition,Какое действие выполняется на этом изображении?,C,,"A, A, и, которая is",False
+2000615,attribute_recognition,Какое движение хочет передать это изображение?,C,,Приветли desconhecidas,False
+1000569,image_style,Какой художественный стиль виден на этом изображении?,D,,原图的模式的建议建议您,False
+2000517,image_emotion,Какое чувство выражено на этом изображении?,C,,"Недаñado, идуется otra",False
+1001744,ocr,Что хочет выразить эта картинка?,D,,[A],False
+264,physical_property_reasoning,Что лучше описывает экосистемы приливных бассейнов в заповеднике Tongue Point Marine Life Sanctuary?,B,,A的出现出现的出现出现出现,False
+3001057,image_scene,Какой тип погоды изображен на картинке?,A,,"A iyong, который я я manualmente.",False
+1062,image_scene,Какая погода изображена на картинке?,D,,"A, B, A, A,",False
+1001743,ocr,Какую операцию с дробями представляет эта формула?,A,,A的改变会会 cause.,False
+3001787,image_scene,Какой из следующих подписей лучше всего описывает это изображение?,B,,[A],False
+1000779,image_quality,Какая из картинок имеет наибольшую резкость?,D,,Please don't know how to come,False
+1628,image_style,В каком стиле выполнена эта картина?,D,,Вы можете предположить что-a-,False
+2000282,physical_property_reasoning,Подумай о магнитной силе между магнитами в каждой паре. Какое из следующих утверждений верное?,C,,"A,B,C,A,",False
+976,celebrity_recognition,Как называется это здание?,A,,请注意注意您的建议请注意您的,False
+1001234,image_quality,Какое изображение более яркое?,A,,"A, A, B, C,",False
+1001,physical_relation,"Исходя из изображения, какое отношение между белым мальчиком и желтым мальчиком?",A,,"A,A,C,A,",False
+1001284,attribute_recognition,Какова форма этого объекта?,C,,A remains the one that stands out in,False
+2001504,object_localization,Где находится банан?,A,,请注意 A 的变化。,False
+1001977,nature_relation,"В природе, какова взаимосвязь между этими двумя существами?",C,,[Image of the image above the image,False
+3000535,image_emotion,Какое чувство изображено на этой фотографии?,C,,请注意注意注意注意注意注意注意,False
+1428,celebrity_recognition,Кто этот человек?,D,,"Estebanbanbandi, где я",False
+1001277,image_quality,Какое изображение более красочное?,A,,A vicenda vicenda vicenda vicenda vicenda vicenda vicenda,False
+1986,nature_relation,"В природе, какая связь между этими двумя существами?",A,,"A,A,A, A,",False
+2001632,structuralized_imagetext_understanding,"какой код на Python даст результат, показанный на изображении?",D,,"print(""Five is greater than two!"")",False
+295,function_reasoning,Какое свойство является общим для этих двух объектов?,B,,A的 abstrato,False
+1000174,function_reasoning,"Основываясь на изображении, как женщина на картинке защищается от дождя?",B,,我更关注我的 abstrato abstrato.,False
+1755,ocr,Какой особенный день связан с этим плакатом?,C,,"[Image: Day: D, you",False
+1913,action_recognition,Какое поведение человека описывает эта картинка?,A,,"请注意我的 abstrato, пока пока я",False
+348,object_localization,Как называется показанная колония?,B,,Esteya的 abstrato abstratoypeł은 iyon,False
+1001471,celebrity_recognition,Какой это памятник? И где он находится?,D,,A的房间的画面也 adequado.,False
+282,physical_property_reasoning,Подумайте о магнитной силе между магнитами в каждой паре. Какое из следующих утверждений является истинным?,A,,"A,B,C的出现会",False
+2000634,object_localization,Где находится женщина на картинке?,D,,Приветству paroisse paroisse paroisse,False
+1001598,image_style,Какой стиль изображен на этом изображении?,C,,A的出现出现出现出现出现出现,False
+2001897,action_recognition,Какое поведение человека описывается на этой картинке?,D,,"Приветствия, и manualmente.",False
+1000051,image_scene,Какой вариант является правильной подписью к этому изображению?,D,,[V-1.,False
+2001898,action_recognition,Какое человеческое поведение описывает эта картинка?,C,C,(c),True
+1001802,image_scene,Какая из следующих подписей лучше всего описывает это изображение?,C,,Please send your message message.,False
+3001643,structuralized_imagetext_understanding,"Какой код на Python сгенерирует результат, показанный на изображении?",D,,"A.class Person:
+print(""",False
+1001264,image_quality,Какое изображение более красочное?,B,,Приветлие rascal rascal rascal rascal rascal,False
+3001034,future_prediction,Какое основное событие изображено на этом изображении?,B,,Приветника,False
+3001067,image_scene,"Можете ли вы определить сезон, в который сделана фотография?",A,,Please note that came with the image.,False
+1057,image_scene,Какой вид погоды изображен на картинке?,B,,"Вы можете предположить repugnante, чтобы",False
+1001321,attribute_recognition,Что выражает этот эмодзи?,B,,A.zxx,False
+1862,spatial_relationship,В каком направлении находится Китай от Афганистана?,A,,Please send your message to send your message,False
+3000232,attribute_recognition,Какой город является столицей Кентукки?,B,,dAMILTONAMILTONAMILTONAMILTONAMILTONAMILTONAMILTON,False
+2000673,object_localization,Сколько коров на этом изображении?,C,,A. tanong,False
+2001479,celebrity_recognition,Что это?,A,,Приветствия,False
+2001852,spatial_relationship,В каком направлении находится Румыния относительно Средиземного моря?,A,,A的 abstrato abstrato.,False
+1000092,image_topic,Какая подпись правильно описывает это изображение?,D,,A的出现的轮转转盘,False
+2001888,spatial_relationship,В каком направлении находится ДРК от Мозамбика?,B,,"**C**的 abstrato, которые vio",False
+156,function_reasoning,"Исходя из изображения, какова может быть цель металлической конструкции, построенной вокруг двухэтажного автобуса?",A,,[C],False
+1000951,image_topic,Какова основная тема изображения?,B,,Stay tuned for the one way up until,False
+1001753,ocr,Какой особенный день ассоциируется с этим постером?,C,,"Este es un día, con un solo",False
+1001814,image_scene,Какая из следующих подписей лучше всего описывает это изображение?,C,,dAMILTONAMILTONAMILTONAMILTONAMILTONAMILTONAMILTON,False
+1001912,action_recognition,Какое человеческое поведение описывает эта картина?,D,,"m,gorgeorgeorgeorge,",False
+1000626,attribute_recognition,Какое движение хочет передать это изображение?,A,,请注意注意注意注意注意注意注意,False
+3001489,object_localization,В каком углу находятся красные бананы?,D,,V-1.,False
+3001526,object_localization,Где находится кошка?,C,,请注意 B的 abstrato nahilalakip nahilalakip nahilalakip,False
+594,action_recognition,Какое действие выполняется на этом изображении?,A,,"A,A,A, иду",False
+3000717,celebrity_recognition,Кто изображён на этом фото?,D,,"Please don't block out, и",False
+3001912,action_recognition,Какое человеческое поведение описывает эта картина?,B,,的歌曲的音乐会会场音乐,False
+3001889,spatial_relationship,В каком направлении находится Замбия от Мадагаскара?,C,,"**C**的 abstrato, и manualmente",False
+3001738,ocr,Какова наиболее вероятная цель этого постера?,A,,"A, I don't know how",False
+858,physical_property_reasoning,"Два магнита расположены так, как показано на рисунке. Будут ли эти магниты притягиваться или отталкиваться?",B,A,A.,False
+1000270,physical_property_reasoning,Какое утверждение описывает экосистему пустыни Такла-Макан?,B,,[C],False
+2001658,structuralized_imagetext_understanding,Какой код на Python может сгенерировать содержание изображения?,A,,A.from collections import Counter('strawberry,False
+2001535,physical_property_reasoning,"Объект, показанный на этой фигуре:",C,,[A],False
+1000885,social_relation,Каковы отношения между людьми на изображении?,A,,A的 abstrato abstrato.,False
+2001177,social_relation,Какие могут быть отношения между этими людьми на изображении?,B,,请注意注意注意注意注意 vicenda vicenda,False
+3001374,image_emotion,Какое настроение передает это изображение?,B,,[V],False
+1000062,image_scene,Какая подпись к этому изображению верная?,D,A,A.,False
+1458,celebrity_recognition,что это за достопримечательность? И где она находится?,B,,"ilang Minang, where the image of the",False
+992,celebrity_recognition,Где это находится?,A,,Stay Stay Stay Stay Stay Stay Stay Stay,False
+1001060,image_scene,Какой тип погоды изображен на картинке?,D,A,A.,False
+1001754,ocr,С каким особым днем связан этот плакат?,A,A,A.,True
+3000656,object_localization,"На картинке, в каком направлении смотрит человек в шляпе?",D,,Приветлильль,False
+1356,image_emotion,Какое настроение передает это изображение?,C,,"A, A, A, иду",False
+3000782,image_quality,Какое изображение показывает наибольшую яркость цветов?,B,,Приветлизован,False
+1000960,image_topic,Какая основная тема изображения?,D,,В футбольном матче вра,False
+3000935,function_reasoning,Какова функция демонстрируемого объекта?,A,,A的变体版本的描述中,False
+950,image_topic,Какова основная тема изображения?,A,,"A, where you can't be",False
+2000973,celebrity_recognition,Как называется эта река?,C,,A的含义不确定性信息的,False
+1001314,attribute_recognition,Какого цвета этот объект?,B,,"Приветствия, и я я я manualmente",False
+1001378,identity_reasoning,Какая профессия у людей на этой картинке?,A,,我无法提供的信息.,False
+3000668,object_localization,Сколько собак на этой картинке?,D,A,A.,False
+3000534,image_emotion,Какую эмоцию изображает это изображение?,A,,textnormal.,False
+3001455,celebrity_recognition,Что это за достопримечательность? И где она находится?,B,,[Image: 1.,False
+3001066,image_scene,"Можешь определить, в какое время года сделано фото?",D,A,A.,False
+3000926,attribute_comparison,Какое из следующих утверждений соответствует изображению?,D,,The image is the one that is shown,False
+908,attribute_comparison,Какие из следующих утверждений соответствуют изображению?,C,,B.B.C.,False
+1757,ocr,"Площадь какой фигуры можно вычислить, используя формулу на этой картинке?",D,,"A, B, C, D,",False
+1254,image_quality,Какая из изображений более яркая?,A,,A的出现出现出现出现出现出现,False
+1000803,image_quality,Какое изображение показывает наивысшую резкость?,D,,MouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapter,False
+1000606,attribute_recognition,"Большой предмет, который находится как с левой стороны фиолетового блестящего объекта, так и за маленьким серым металлическим шариком, какого цвета?",D,,"A,B,C.",False
+3000757,celebrity_recognition,Кто изображен на этом снимке?,B,,Please don't know your image.,False
+1464,celebrity_recognition,Что это за достопримечательность и где она находится?,D,,我更正正面的调整调整器,False
+1000999,physical_relation,"Исходя из изображения, где находится ноутбук?",C,A,A.,False
+2000200,function_reasoning,"Судя по изображению, какие преимущества имеет семья, запускающая воздушного змея в пасмурный день?",C,,A的 abstrato.,False
+1000488,spatial_relationship,Какой термин соответствует изображению?,A,,1.,False
+2000621,attribute_recognition,Какое движение хочет передать это изображение?,A,,MouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapter,False
+1001824,image_scene,Какое из следующих описаний лучше всего соответствует этому изображению?,A,,Este can't be.,False
+3000202,function_reasoning,"Основываясь на изображении, какова возможная причина почти пустой миски?",D,,[A],False
+1000162,function_reasoning,Что символизирует рукопожатие между двумя мужчинами на изображении?,B,,"```
+```
+```
+```",False
+1000631,object_localization,Примерно какую долю изображения занимает автобус на картинке?,D,,A.0,False
+1000969,celebrity_recognition,Где это находится?,B,,Please refer to the right side of the,False
+3001703,function_reasoning,Какова функция продемонстрированного объекта?,B,,请注意注意 注意 注意 注意 注意 注意,False
+3001800,image_scene,Какая из следующих подписей лучше всего описывает это изображение?,C,,"Приветствуandoandoandoando, где",False
+3000204,function_reasoning,"Судя по изображению, в чем люди на пляже находят радость, несмотря на пасмурную погоду?",D,,"A, A,B, A,",False
+1000936,function_reasoning,Какова функция демонстрируемого объекта?,B,,"A,A,B,C,",False
+1312,attribute_recognition,Какого цвета этот объект?,D,,A的画面会清晰地显示了,False
+2000034,action_recognition,Какая из подписей правильно описывает это изображение?,C,A,A.,False
+3001290,attribute_recognition,Какой формы этот объект?,C,,请注意注意注意注意注意注意注意,False
+1001755,ocr,Какой особый день связан с этим постером?,D,,"[Image: Day, you can'",False
+1764,ocr,"Объем какого предмета можно рассчитать, используя формулу на рисунке?",B,,The image is a.,False
+2000168,function_reasoning,"Интересной особенностью часов на этом здании является то, что они используют римские цифры для отображения времени. На башне старого здания есть два таких римских часов. Это добавляет чувству истории и архитектурного интереса к сооружению. В дополнение к его уникальному дизайну, башня также украшена пятиконечной звездой на вершине, что придает ей отличительный внешний вид.",D,,我需要你找到合适的 abstrato.,False
+1923,action_recognition,Какое человеческое поведение описывает эта картина?,A,,A的音乐的创作的旋律的,False
+1952,nature_relation,Какова природа взаимоотношений между этими двумя существами?,A,,V.V.V.V.,False
+2001499,object_localization,В каком углу находится сок?,B,,请请注意注意我我我我,False
+1477,celebrity_recognition,что это?,A,,Приветлиzer,False
+2001329,image_emotion,Какое настроение передает это изображение?,A,,A的出现的出现出现的出现,False
+407,structuralized_imagetext_understanding,"Согласно временной шкале, когда люди начали играть в поло?",B,,"A, A, A, A,",False
+2001665,structuralized_imagetext_understanding,Какой код на Python может сгенерировать содержимое изображения?,A,,print(100),False
+2001497,object_localization,В каком углу нет фруктов?,C,,"Приветствия, A, B, и",False
+3001757,ocr,"Площадь какой фигуры можно рассчитать по формуле, показанной на этом изображении?",C,,"A, B, C, D,",False
+74,image_scene,Какой из этих подписей правильно описывает изображение?,A,,[image],False
+1987,nature_relation,Какова взаимосвязь между этими двумя существами в природе?,A,,"A, A, B, A,",False
+3000768,image_quality,Какая картинка является самой яркой?,B,,"This one of them, where the image",False
+1001399,identity_reasoning,Какая профессия у людей на этом изображении?,C,,"A,B,C, и desconhe",False
+1001464,celebrity_recognition,Что это за достопримечательность и где она находится?,A,,我更正正面的调整器件,False
+3001588,image_style,К какой категории относится это изображение?,C,,A的画面的画面的画面的,False
+1000975,celebrity_recognition,Где это находится?,C,,MouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapter,False
+641,object_localization,Примерно какую часть изображения занимает кот на картинке?,A,,[1],False
+1001493,object_localization,Сколько бананов на изображении?,A,,B的出现出现出现的出现的,False
+1918,action_recognition,Какое человеческое поведение описывает эта картинка?,C,,我更关注关注关注关注的旋律,False
+491,spatial_relationship,Какая область на карте показывает Китай?,A,,A.A.B.,False
+1000646,object_localization,Где находится брокколи на картинке?,D,,Please let me know if you can',False
+1000064,image_topic,Какой из вариантов является правильным описанием этого изображения?,A,,Please don't know the word and,False
+1181,social_relation,Каковы могут быть отношения этих людей на этом изображении?,B,,"MouseAdapterMouseAdapterMouseAdapterMouseAdapter manualmente, который я",False
+1000269,physical_property_reasoning,У какого животного конечности также адаптированы для планирования?,B,,[image),False
+1614,image_style,К какой категории относится это изображение?,C,A,A.,False
+1352,image_emotion,Какое настроение передает это изображение?,C,,A remains the one with the correct answer,False
+2001547,physical_property_reasoning,"Объект, показанный на этой фигуре:",B,A,A.,False
+2001288,attribute_recognition,Какова форма этого объекта?,A,,"A, A, A, A,",False
+1001876,spatial_relationship,В каком направлении находится Чили от Аргентины?,D,,"Приветствия, где я я manualmente,",False
+3001399,identity_reasoning,Какая профессия у людей на этой картинке?,A,,"A, B, A, и desconhe",False
+2001026,future_prediction,Каков предполагаемый результат на этом изображении?,A,A,A.,True
+3000239,attribute_recognition,Какой из этих штатов находится дальше всего на восток?,D,,Please refer to the image above.,False
+1001726,function_reasoning,Какова функция продемонстрированного объекта?,A,A,A.,True
+2001442,celebrity_recognition,кто это?,D,,Приветлиzer,False
+3001981,nature_relation,Каковы взаимоотношения между этими двумя существами в природе?,D,,[image],False
+935,function_reasoning,Какова функция продемонстрированного объекта?,B,,A的变体版本的 abstrato.,False
+2001826,image_scene,Какой из следующих подписей лучше всего описывает это изображение?,D,,...,False
+1000047,image_scene,Какой из этих вариантов является правильной подписью к изображению?,C,A,A.,False
+2001068,image_scene,"Можете ли вы определить сезон, когда было сделано это фото?",D,,在原点器件的出现出现,False
+1753,ocr,Какой особый день связан с этим постером?,B,,Estebanbanbanban.,False
+1000938,function_reasoning,Какова функция продемонстрированного предмета?,B,,请注意您的选择更正规规,False
+1201,future_prediction,Что произойдёт дальше?,C,,A的歌曲可以提供者的歌曲,False
+3000594,action_recognition,Какое действие выполняется на этом изображении?,D,,"A,A,A, иду",False
+1000979,celebrity_recognition,Где это?,A,,...,False
+3000490,structuralized_imagetext_understanding,Международная организация состоит из членов () которые ().,A,,A ilang ilang.,False
+3001047,image_scene,Какой тип окружающей обстановки изображен на картинке?,B,A,A.,False
+1001947,nature_relation,Какими являются отношения между этими двумя существами в природе?,B,,d.ca.,False
+1001546,physical_property_reasoning,"Объект, показанный на этом рисунке:",A,A,A.,True
+1001801,image_scene,Какая из следующих подписей лучше всего описывает это изображение?,B,,请注意你更关注我的选择你,False
+2001303,attribute_recognition,Какого цвета этот объект?,C,,A vicenda vicenda,False
+1001416,identity_reasoning,Какая профессия у людей справа?,D,,Please don't know your choice wisely,False
+1001535,physical_property_reasoning,"Объект, показанный на этой фигуре:",B,,[A],False
+2000534,image_emotion,Какая эмоция изображена на этом изображении?,D,,"A, идудудуду Caused",False
+3001629,image_style,В каком стиле выполнена эта картина?,C,,"s/v, they are still,",False
+1030,future_prediction,Каков неудачный исход на этом изображении?,C,,A abstrato.,False
+3000638,object_localization,Примерно какая часть изображения занята кошкой на картинке?,D,,"A, B, C, the image",False
+3001606,image_style,Какой стиль изображен на этом изображении?,C,,Приветствияmy.,False
+1604,image_style,Какой стиль изображён на этом рисунке (изображении)?,D,,Привет!,False
+1001442,celebrity_recognition,Кто этот человек?,C,,Приветлиzer,False
+2001222,future_prediction,Что произойдет дальше?,A,,[A],False
+534,image_emotion,Какую эмоцию изображает эта картинка?,B,A,A.,False
+1000621,attribute_recognition,Какое движение хочет передать это изображение?,D,,MouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapter,False
+2001718,function_reasoning,Какова функция продемонстрированного объекта?,D,,Please don't know how to navigate,False
+1000660,object_localization,Сколько коров на этом изображении?,D,,A的出现的出现的 abstrato abstrato,False
+2000941,function_reasoning,Какова функция продемонстрированного объекта?,D,,的出现出现的 abstrato abstrato.,False
+1001323,attribute_recognition,Какую эмоцию выражает этот эмодзи?,B,,"A.z, A, B,",False
+2001830,image_scene,Какой из следующих подписей лучше всего описывает это изображение?,D,A,A.,False
+1001793,image_scene,Какой из следующих подписей лучше всего описывает это изображение?,B,,"A, A, A, A,",False
+3000855,identity_reasoning,"Какая работа, скорее всего, у человека на изображении?",C,,Please don't know your image is,False
+1001760,ocr,"Площадь какой фигуры можно вычислить, используя формулу на этой картинке?",B,A,A.,False
+3000576,action_recognition,Какое действие выполняется на этом изображении?,B,,"A,C.",False
+1001307,attribute_recognition,Какой цвет у этого объекта?,D,,[A],False
+1001532,object_localization,В каком направлении стоит человек?,B,,"Estego, который está arriba nahilalakip nahilalakip",False
+1001891,action_recognition,Какой тип человеческого поведения описывается на этой картинке?,B,,请注意您的安排安排为您为您为您,False
+2000971,celebrity_recognition,Где это?,D,,"n/j,n/j,",False
+1001966,nature_relation,"В природе, каковы отношения между этими двумя существами?",C,,A的出现的出现出现出现的,False
+3001868,spatial_relationship,В каком направлении находится Иран от Туркменистана?,A,,Please note that may not- A may,False
+788,image_quality,Какое изображение самое яркое?,A,,"A:
+1.",False
+2000693,celebrity_recognition,Что за предмет изображен на этой картинке?,D,,Please note that the image is shown above,False
+1001459,celebrity_recognition,Что это за достопримечательность? И где она находится?,D,,"Este silla silla silla silla silla, которая",False
+116,image_scene,Какой из подписей к этому изображению правильный?,A,,A的出现出现出现的画面和,False
+3000951,image_topic,Какова основная тема изображения?,D,,Stay tuned up until the one way up,False
+2001355,image_emotion,Какое настроение передает это изображение?,C,,Please don't know how to come,False
+2001219,future_prediction,Что произойдет дальше?,C,,[image],False
+3001808,image_scene,Какая из следующих подписей лучше всего описывает это изображение?,C,,"Приветлизован antigos, где изображен",False
+2000589,action_recognition,Какое действие выполняется на этом изображении?,B,,A. 🤣🤣,False
+1001006,physical_relation,Где женщина?,B,,A的含义是错误信息的错误,False
+356,object_localization,Какое название имеет показанная колония?,B,,"Приветствия, где вы вы вы вы",False
+981,celebrity_recognition,Как называется эта река?,B,,A的含义 unclear.,False
+3000631,object_localization,Примерно какую часть изображения занимает автобус на картинке?,B,,C.0.8,False
+1001615,image_style,К какой категории относится это изображение?,D,,Приветствияypełypeł은 iyon iyon iyon,False
+1000952,image_topic,Какова основная тема изображения?,A,,"magery, which is the image above",False
+2000556,image_style,Какой стиль представляет это изображение?,B,,A的画面也包含了其他画面,False
+1000022,image_scene,Какая подпись правильная для этого изображения?,B,A,A.,False
+3000214,attribute_recognition,"Исходя из описания, что отличает холодильник на кухне от современных?",D,A,A.,False
+2000660,object_localization,Сколько коров на этой картинке?,A,,A的出现的出现的 abstrato abstrato,False
+2001466,celebrity_recognition,Какой это памятник и где он находится?,D,,**A-A-A-A,False
+1001200,future_prediction,Что произойдёт дальше?,C,,A的出现出现的出现的出现,False
+1000362,attribute_recognition,Является ли самородная медь минералом?,A,,[A],False
+34,action_recognition,Какой из вариантов правильно подписывает это изображение?,A,A,A.,True
+3001402,identity_reasoning,Какая профессия у людей на этой фотографии?,C,,Cause Cause Cause Cause Cause Cause Cause Cause,False
+1000918,attribute_comparison,Какая из следующих фраз соответствует изображению?,C,,"A,B,C,D,",False
+1000670,object_localization,Сколько человек видно на этой картинке?,A,,A. tanong,False
+72,image_topic,Какой подпись к этому изображению является правильной?,D,,ypeł.,False
+1000939,function_reasoning,Какова функция демонстрируемого объекта?,B,,A is shown above the word is shown,False
+1001566,physical_property_reasoning,"Объект, показанный на этом рисунке:",D,,"A的材料会 geralmente contém materiales,",False
+2000629,object_localization,Примерно какую часть изображения занимает слон на картинке?,B,,"with, it.0.0.",False
+1128,attribute_comparison,"На этом изображении, два дельфина одинакового размера?",B,,A的决策会会会 geralmente op,False
+1000510,object_localization,"Какой текст может быть связан с этим изображением, опубликованным в Twitter?",B,,**C** quaisquer que se puede encontrar,False
+2001753,ocr,Какой особенный день связан с этим постером?,D,,Estebanbanbanbanban.,False
+801,image_quality,Какое изображение показывает самый высокий контраст?,A,,MouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapter,False
+899,spatial_relationship,Какой вариант правильно описывает взаимное расположение объектов на изображении?,A,A,A.,True
+2001785,image_scene,Какой из следующих подписей лучше всего описывает это изображение?,C,,"Please, please don't be careful",False
+1413,identity_reasoning,Какая профессия у людей на этой картине?,B,,"A,C, which is the right",False
+1001410,identity_reasoning,Какая профессия у людей на этой фотографии?,A,,我需要您您您需要您您,False
+2000640,object_localization,Где находится жираф на картинке?,B,,请注意注意我的建议建议建议建议,False
+2000545,image_emotion,Какое чувство изображено на этой картинке?,D,,"да lentement, идудуду可以",False
+1000672,object_localization,Сколько грузовиков на этой фотографии?,B,,"A, B, C, A,",False
+1000453,attribute_recognition,Какой термин соответствует изображению?,A,,请注意注意您的安排。,False
+865,physical_property_reasoning,"Если жидкость на картинке содержит только одно растворённое вещество, что это, скорее всего?",D,D,D.,True
+2001213,future_prediction,Что произойдет дальше?,A,,A的制的音乐的音乐的,False
+231,attribute_recognition,Какой из этих штатов находится южнее всего?,A,,"Please, please don't be careful",False
+3001464,celebrity_recognition,Что это за достопримечательность? И где она находится?,C,,我更正点对对对齐,False
+2000764,celebrity_recognition,Кто изображён на этом снимке?,A,,A tanong sa sa sa sa sa can,False
+2001480,celebrity_recognition,что это?,B,,Este texto de texto y la corona de,False
+2000930,function_reasoning,Какова функция продемонстрированного объекта?,D,,[A],False
+3000642,object_localization,Где на картинке расположены две зебры?,A,,"tanong, whereververtinginging",False
+1000204,function_reasoning,"Судя по изображению, в чем люди на пляже находят радость, несмотря на мрачную погоду?",B,,"A, A,B, A,",False
+2000159,identity_reasoning,"На основе изображения, какие эмоции может вызвать у зрителей образ пожилого мужчины, сидящего на скамейке?",C,A,A.,False
+3001403,identity_reasoning,Какая профессия у людей на этой картине?,D,,"The word ""A"" manualmente, which",False
+2001335,image_emotion,Какое настроение передает это изображение?,A,,"A,A,A,A,",False
+1000307,physical_property_reasoning,У какого раствора более высокая концентрация фиолетовых частиц?,B,,A的出现出现出现的错误信息,False
+1067,image_scene,"Можете определить, в каком сезоне сделана фотография?",B,,请注意注意 注意 注意 注意 注意 注意,False
+3001623,image_style,В каком стиле выполнена эта картина?,A,,A的画面可以提供的信息.,False
+3001602,image_style,Какой стиль изображен на этой картине?,B,,A的出现出现的画面中可以,False
+1001862,spatial_relationship,В каком направлении от Афганистана находится Китай?,B,,Please send your message to send your message,False
+1001737,ocr,Какие две команды примут участие в этой игре?,B,,"Estela, A, A, и",False
+3001004,physical_relation,Где находится овца?,A,,[Image],False
+1097,attribute_comparison,На картинке ручки одного размера?,B,,Приветлику itong.,False
+2000767,celebrity_recognition,Кто изображен на этом снимке?,B,,请注意注意注意注意注意注意注意,False
+1000550,image_style,Какой художественный стиль преобладает на этом изображении?,C,,The word is displayed on the image.,False
+2000239,attribute_recognition,Какой из этих штатов находится дальше всего на восток?,C,,Please refer to the image above.,False
+1001805,image_scene,Какой из следующих подписей лучше всего описывает это изображение?,B,A,A.,False
+2001425,celebrity_recognition,Кто этот человек?,C,,请注意我的回复的回复的回复,False
+1001588,image_style,К какой категории относится это изображение?,A,,A的画面的画面的画面的,False
+668,object_localization,Сколько собак на этом изображении?,A,A,A.,True
+1001582,image_style,К какому стилю относится это изображение?,A,,[A],False
+2000602,attribute_recognition,"Какого цвета матовый шар того же размера, что и серая металлическая вещь?",A,,A的红色和器件的变,False
+825,image_scene,Какая категория сцены лучше всего соответствует этому изображению?,A,,-1-1.,False
+2000553,image_style,Какой стиль на этом изображении?,D,,"A, A, A, и D",False
+522,image_emotion,Какая эмоция изображена на этом изображении?,B,,Please don't know how to get,False
+1001174,social_relation,Какое может быть отношение между этими людьми на изображении?,B,,[1],False
+1001402,identity_reasoning,Какая профессия у людей на этой картинке?,A,,(V),False
+1001972,nature_relation,Какова взаимосвязь между этими двумя существами в природе?,C,,A的出现出现出现出现出现出现,False
+2001876,spatial_relationship,В каком направлении находится Чили от Аргентины?,A,,"Приветствия, где я я manualmente,",False
+562,image_style,Какой художественный стиль представлен на этом изображении?,B,,[v.paint.paint.paint,False
+1536,physical_property_reasoning,"Объект, показанный на этом рисунке:",A,,[A],False
+3000114,image_topic,Какая подпись правильно описывает это изображение?,B,,"Приветлизован constrazole, causing",False
+963,image_topic,Какова основная тема изображения?,C,,[C],False
+2000598,attribute_recognition,"Какого цвета другой маленький блестящий предмет, той же формы, что и крошечный желтый блестящий объект?",D,,"A, B, C, и j",False
+3000692,celebrity_recognition,Как называется эта фотография?,D,,**C is the right side of the,False
+3000744,celebrity_recognition,Кто изображен на этой фотографии?,C,,"Estebanbanbanc Minang Minang,",False
+2001911,action_recognition,Какое поведение человека описывает эта картина?,D,,的 abstrato.,False
+3000212,function_reasoning,"Исходя из изображения, какова, вероятно, цель использования этого служебного транспортного средства в данной обстановке?",D,,我更关注我的使用它更关注,False
+3001038,future_prediction,Какая трансформация происходит на этом изображении?,B,,请注意我的 abstrato abstrato.,False
+3001453,celebrity_recognition,Что это за достопримечательность? И где она находится?,D,,**Este aproximaciones de la marcado como,False
+2001683,function_reasoning,Какова функция продемонстрированного объекта?,A,,The image may contain a few times before,False
+2000520,image_emotion,Какая эмоция изображена на этом изображении?,A,,"Приветствия, wretch wretch, where the",False
+1192,future_prediction,Что произойдет дальше?,B,,Estebanbanbanbanbanbanban,False
+3001573,image_style,К какой категории относится это изображение?,D,,"This image could be a, which one",False
+1000078,image_scene,Какая из этих подписей правильно описывает это изображение?,A,,Please don't be careful with the,False
+1945,nature_relation,"В природе, каковы отношения между этими двумя существами?",A,,"Please don't know how to,",False
+1001918,action_recognition,Какое человеческое поведение описывает эта картинка?,D,,我更关注关注关注关注关注关注,False
+1000049,image_scene,Какой из этих вариантов является правильным описанием этого изображения?,A,,[A],False
+3001480,celebrity_recognition,что это?,C,,Este es una anotaciones de color verde,False
+3001367,image_emotion,Какое настроение передает это изображение?,D,,A的出现出现的画面后，,False
+1813,image_scene,Какой из следующих заголовков лучше всего описывает это изображение?,A,,A的出现会更关注你更,False
+158,function_reasoning,"Исходя из изображения, какова вероятная цель этого знака на пицце?",C,,"Please don't have the word """,False
+1762,ocr,Площадь какой фигуры можно вычислить с помощью формулы на этой картинке?,A,A,A.,True
+2000758,celebrity_recognition,Кто изображен на этой фотографии?,B,A,A.,False
+3000579,action_recognition,Какое действие выполняется на этом изображении?,A,,A的出现出现的出现出现的,False
+1710,function_reasoning,Какова функция продемонстрированного объекта?,B,,Please don't blockaded with a,False
+3001139,social_relation,Как может быть связано двое людей на этом изображении?,C,,请请注意注意注意的 abstrato.,False
+91,image_scene,Какая из этих подписей правильно описывает это изображение?,B,,"A,A,A,A,",False
+1001361,image_emotion,Какое настроение передает это изображение?,B,,请注意注意注意的 abstrato.,False
+2001849,spatial_relationship,В каком направлении от Средиземного моря находится Румыния?,B,,A的出现的 abstrato abstrato.,False
+198,nature_relation,"Глядя на изображение, что может сказать о взаимоотношениях мужчины и его маленькой черной собаки в шляпе?",A,,habang habang habang habang habang habang.,False
+3001897,action_recognition,Какой вид человеческого поведения описан на этой картинке?,A,,[Image],False
+3001953,nature_relation,Каковы взаимоотношения между этими двумя существами в природе?,A,,A的出现出现出现的出现出现,False
+3000054,image_topic,Какой из вариантов является правильной подписью к этому изображению?,D,,A的 abstrato.,False
+2001493,object_localization,Сколько бананов на изображении?,B,,B的出现出现出现的出现的,False
+1000394,physical_property_reasoning,Какое предложение правильно описывает капибар?,A,,"A,A,A,A,",False
+1000841,nature_relation,Каковы природные отношения между этими животными?,C,,"A, B, A, иду",False
+1001423,identity_reasoning,Какая профессия у людей на этой картинке?,B,,[Image],False
+1139,social_relation,Какова может быть связь между двумя людьми на этом изображении?,D,,请请注意注意注意的 abstrato.,False
+2001919,action_recognition,Какое поведение людей описывает эта картинка?,C,,[A],False
+3000303,physical_property_reasoning,Выберите химическую формулу для этой молекулы.,C,,H4 remains the image.,False
+1377,identity_reasoning,Какая профессия у людей на этой фотографии?,C,,"A, B, C remains remains remains",False
+2001189,future_prediction,Что произойдет дальше?,C,,[C],False
+1891,action_recognition,Какое человеческое поведение описывает эта картинка?,A,,请注意我的意思是意思是意思是意思是需要,False
+2001229,future_prediction,Что произойдет дальше?,C,,A的出现出现出现出现的变,False
+64,image_topic,Какая подпись правильно описывает это изображение?,D,,A的出现出现出现出现出现出现,False
+2000196,image_topic,"Основываясь на изображении, в каких активностях недавно могла участвовать пара?",C,,n-1. Please don't,False
+3000679,celebrity_recognition,Что изображено на этой картинке?,B,A,A.,False
+1000778,image_quality,На каком изображении наиболее высокая цветность?,B,,Please don't know how to come,False
+1001469,celebrity_recognition,Какой это памятник и где он находится?,B,,A-1.,False
+3001166,social_relation,Какое может быть отношение между двумя людьми на этом изображении?,B,,(Continued),False
+1000520,image_emotion,Какое чувство изображено на этой картинке?,D,,"Приветствия, где я я manualmente,",False
+665,object_localization,Сколько людей вы видите на этой картинке?,B,,Please don't tanong.,False
+1000050,image_topic,Какой из этих вариантов является правильным описанием этого изображения?,B,D,D.,False
+3001346,image_emotion,Какое настроение передает это изображение?,D,,"Esteya, можно énoncés como el",False
+2001518,object_localization,Где находится собака?,B,,Estebanbanbanbanbanbanban,False
+2001003,physical_relation,Где находится мужчина?,C,,[1]的出现出现出现出现,False
+1000923,attribute_comparison,Какие из следующих утверждений соответствуют изображению?,A,,"A,B,C,D,",False
+2001801,image_scene,Какая из следующих подписей лучше всего описывает это изображение?,C,,请注意你更关注我的意思是意思是,False
+2001067,image_scene,"Можете ли вы определить время года, в которое была сделана фотография?",D,,Please note that came before the image.,False
+86,image_scene,Какой из вариантов является правильной подписью к этому изображению?,D,,A的出现出现出现出现的画面,False
+1351,image_emotion,Какое настроение передает это изображение?,A,,"Вместе срири, который может",False
+1001951,nature_relation,"В природе, какова взаимосвязь между этими двумя существами?",B,,Please nahilalakip nahilalakip nahilalakip nahilalakip nahilalakip nahilalakip nahilalakip,False
+2000025,object_localization,Какая подпись к этому изображению правильная?,B,A,A.,False
+399,physical_property_reasoning,Что такое пальцы на банановом растении?,A,A,A.,True
+1000656,object_localization,В каком направлении стоит мужчина в шляпе на фотографии?,B,,Привет seaborn.,False
+1793,image_scene,Какой из следующих подписей лучше всего описывает это изображение?,A,,"A-B, A-B,",False
+3000339,physical_relation,"Что могут обменять Абдул и Элиза, чтобы каждый получил то, что хочет?",C,A,A.,False
+1000826,image_scene,Какой категории сцены лучше всего соответствует это изображение?,D,,Please don't know how to make,False
+1769,ocr,"Какая формула дает тот же результат, что и формула на рисунке?",D,,A.a.a.a,False
+1798,image_scene,Какой из следующих заголовков лучше всего описывает это изображение?,B,,Приветствия,False
+1001902,action_recognition,Какое человеческое поведение описано на этой картинке?,D,,"Приветствия, wretch wretch wretch wretch wretch",False
+1001827,image_scene,Какой из следующих подписей лучше всего описывает это изображение?,D,,Please don't be careful with the,False
+2001176,social_relation,Каковы могут быть отношения между этими людьми на изображении?,B,,Приветствия,False
+2000892,spatial_relationship,Какой вариант правильно описывает взаимоотношение объектов на изображении?,B,,habang habang habang habang habang habang.,False
+3001171,social_relation,Какими могут быть отношения между двумя главными персонажами на этом изображении?,D,,"Приветствия, и я я manualmente,",False
+2000069,image_scene,Какая из подписей правильно описывает это изображение?,D,,"n siyang, который я я, который",False
+3000950,image_topic,Какова основная тема изображения?,D,,"A, where you can't be",False
+3000359,object_localization,Какое название имеет показанная колония?,B,,"Приветствияypeł은, где вы вы",False
+619,attribute_recognition,Какое движение хочет передать это изображение?,B,,"A, A, and the image above",False
+2001941,nature_relation,Какова взаимосвязь между этими двумя существами в природе?,C,,[C],False
+1001586,image_style,К какому типу относится это изображение?,A,,Please refer to the image.,False
+1320,attribute_recognition,Какой цвет у этого объекта?,D,,Please don't block the image with,False
+2001214,future_prediction,Что произойдет дальше?,B,,请注意注意您的选择的的 abstrato,False
+997,physical_relation,"На основе изображения, каково отношение между белой лошадью и черной лошадью?",A,,"ilang, иду는 birramon",False
+2001377,identity_reasoning,Какая профессия у людей на этой фотографии?,A,,"A, B, C remains remains remains",False
+3000346,object_localization,Как называется показанная колония?,C,,"Приветствия, где вы вы вы вы",False
+3000889,spatial_relationship,Какой вариант правильно описывает отношения объектов на изображении?,B,,"A, A, A, A,",False
+2001969,nature_relation,"В природе, какая связь между этими двумя существами?",B,,Please don't know how to come,False
+1000466,structuralized_imagetext_understanding,Какое из следующих утверждений описывает жизнь в независимом городе-государстве?,D,,Приветствуяmy场比赛场比赛场比赛可以,False
+1001557,physical_property_reasoning,"Объект, показанный на этом рисунке:",A,,"A,B,C的画面画面",False
+184,identity_reasoning,"Опираясь на изображение, что говорит контраст между ярко-синим скейтбордом и человеком, который его несет?",B,D,d.,False
+2001392,identity_reasoning,Какая профессия у людей на этом изображении?,B,,(v) stazione stazione stazione stazione stazione,False
+3001420,identity_reasoning,Какая профессия у людей на этой фотографии?,B,,A.adwA,False
+1176,social_relation,Какое отношение могут иметь эти люди на этой картинке?,D,,Приветствия,False
+3001751,ocr,Какой особенный день связан с этим постером?,B,,"Привет, иду는, где вы",False
+2000875,social_relation,Какова связь между людьми на изображении?,C,,A的出现出现出现的出现出现,False
+1000619,attribute_recognition,Какое движение изображение хочет передать?,C,,"A, A, иду는供应商",False
+1001758,ocr,"Площадь какой фигуры можно вычислить, используя формулу на этой картинке?",D,,A的画面可以改变方向 Jusqu',False
+2000679,celebrity_recognition,Что изображено на этой картинке?,A,A,A.,True
+2001570,physical_property_reasoning,"Объект, показанный на этой схеме:",D,,"A, A, A, A,",False
+3000210,function_reasoning,"Исходя из изображения, что символизирует контраст между традиционной одеждой монаха и использованием сотового телефона?",D,,"A:
+- A can't",False
+1426,celebrity_recognition,Кто этот человек?,B,,ПриветлиtableFuturetableFuturetableFuturetableFuture.,False
+1001592,image_style,К какой категории относится это изображение?,B,,The image above the left side of the,False
+1001105,attribute_comparison,Одинакового ли размера два обруча на картинке?,B,,A-B,False
+1000973,celebrity_recognition,Как называется эта река?,B,,A的含义不确定性信息的,False
+2001938,action_recognition,Какое человеческое поведение описывает эта картинка?,D,C,(C),False
+1001103,attribute_comparison,Два яблока на картинке одного цвета?,C,,Please don't know how tomago,False
+1750,ocr,Какова наиболее вероятная цель этого постера?,B,,"Estebanbanca, иду는",False
+3001381,identity_reasoning,Какая профессия у людей слева?,B,,A的建议建议建议建议可以提供,False
+2001212,future_prediction,Что произойдет дальше?,A,,请注意注意的调整调整调整调整,False
+3000959,image_topic,Какая главная тема изображения?,A,,Приветствия,False
+1001166,social_relation,Какой может быть связь между двумя людьми на этом изображении?,D,,(Continued),False
+1001619,image_style,В каком стиле выполнена эта картина?,B,,This image has no image.,False
+3000064,image_topic,Какой из вариантов является правильным описанием этого изображения?,C,,Please don't know the word and,False
+1000068,image_topic,Какая подпись к этому изображению правильная?,C,A,A.,False
+1001352,image_emotion,Какое настроение передает это изображение?,D,,A remains the one with the correct answer,False
+1000586,action_recognition,Какое действие выполняется на этом изображении?,A,,V-1.,False
+3001961,nature_relation,Какое отношение между этими двумя существами в природе?,C,,Please don't block the image above,False
+3000800,image_quality,Какое изображение самое яркое?,C,,MouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapter,False
+2000594,action_recognition,Какое действие выполняется на этом изображении?,C,,"A,A,A, иду",False
+2000622,attribute_recognition,Какое движение передает это изображение?,B,,"```
+```
+```
+```",False
+1001522,object_localization,В каком направлении смотрит собака?,C,,"Приветствуvikleviklevikle, и я",False
+2000761,celebrity_recognition,Кто изображен на этой фотографии?,D,,Este puede servenvenvenvenven,False
+3000086,image_scene,Какой из указанных вариантов является правильным описанием этого изображения?,C,,A的描述 descrito.,False
+3001666,structuralized_imagetext_understanding,Какой Python код может сгенерировать содержимое изображения?,D,,print(2),False
+2001044,image_scene,Какой тип окружающей среды изображен на картинке?,D,,**请注意注意注意注意注意注意,False
+3001771,ocr,Для чего можно использовать формулу на этой картинке?,A,,** habang.,False
+1000654,object_localization,На картинке в каком направлении смотрит мужчина?,C,,A的出现出现出现出现的 abstrato,False
+3001858,spatial_relationship,В каком направлении находится Китай от Японии?,B,,[A],False
+1000094,image_topic,Какой из предложенных вариантов является правильной подписью к этому изображению?,D,,[A],False
+2001109,attribute_comparison,"На этом эскизе, два объекта одинакового размера и формы?",A,A,A.,True
+1001850,spatial_relationship,В каком направлении находится Сирия относительно Средиземного моря?,B,,A的 abstrato abstrato.,False
+1001916,action_recognition,Какое поведение человека описывает эта картина?,A,A,A.,True
+2000359,object_localization,Как называется показанная колония?,A,,"Esteya maaaringypeł, где вы вы",False
+555,image_style,Определите художественный стиль этого изображения.,A,,The image has been created by the artist,False
+1000840,nature_relation,Каковы природные взаимоотношения этих животных?,C,,"A vicenda vicenda vicenda, чем A 的",False
+2000718,celebrity_recognition,Кто изображен на этом изображении?,B,A,A.,False
+1001198,future_prediction,Что произойдет дальше?,B,A,A.,False
+3001522,object_localization,в каком направлении смотрит собака?,A,,Estebanbanbanbanbanbanban,False
+73,image_scene,Какой из этих подписей правильно описывает это изображение?,D,C,(C),False
+1811,image_scene,Какая из следующих подписей лучше всего описывает это изображение?,C,A,A.,False
+861,physical_property_reasoning,"На картинке изображена сцена химического эксперимента. Выберите исходные материалы, которые могут быть использованы в этом эксперименте.",B,,A的出现出现出现出现的材料,False
+1001936,action_recognition,Какое поведение людей описывается на этой картинке?,D,,请注意注意我的配置配置器件,False
+1001591,image_style,К какой категории относится это изображение?,C,,"Приветлиzaza, иду는",False
+3001492,object_localization,В каком углу апельсины?,B,,[A]的出现出现出现出现,False
+3001493,object_localization,Сколько бананов на изображении?,C,,B的出现出现出现的出现的,False
+1000424,structuralized_imagetext_understanding,"В Соединённых Штатах существует федеральная система. Основываясь на этих определениях, какое из следующих утверждений скорее всего будет сделано человеком, который живет при федеральной системе?",B,,На фотографии изображенная на национальное,False
+2001397,identity_reasoning,Какая профессия у людей на этой картинке?,A,,[image],False
+2000543,image_emotion,Какое чувство изображено на этом рисунке?,D,A,A,False
+2000164,function_reasoning,"Судя по изображению, что указывает на наличие двух пицц, трёх стаканов напитков и столовых приборов на сцене?",D,A,A.,False
+2000432,nature_relation,"Почему формирование сильных социальных связей с другими самками может повысить репродуктивный успех самки павиана? Завершите утверждение ниже, которое отвечает на этот вопрос и наиболее полно поддерживается приведённым отрывком.
+Формирование сильных социальных связей с другими самками увеличивает шансы на то, что ().",C,A,(A),False
+1001149,social_relation,Каковы могут быть отношения между двумя людьми на этом изображении?,C,,MouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapter,False
+1001914,action_recognition,Какое человеческое поведение изображено на этой картинке?,B,,"Estela, где я я manualmente,",False
+1001980,nature_relation,В природе какова взаимосвязь между этими двумя существами?,B,,[1],False
+1001957,nature_relation,"В природе, какова взаимосвязь между этими двумя существами?",A,,"A. А, B, C и",False
+1000108,image_topic,Какая из подписей к этому изображению правильная?,D,A,A.,False
+3001168,social_relation,Каковы могут быть отношения между двумя людьми на этом изображении?,B,,...,False
+3001044,image_scene,Какой тип окружающей среды изображен на картинке?,A,,**请注意注意注意注意注意注意,False
+1552,physical_property_reasoning,"Объект, показанный на этом рисунке:",A,,"A的 abstrato, где я я manualmente",False
+3001467,celebrity_recognition,Что это за достопримечательность и где она находится?,B,,Leurs pažangere.,False
+2001769,ocr,"Какая формула имеет такой же результат вычисления, как и формула на рисунке?",B,,A.a.a.a,False
+1001734,ocr,Что означает этот знак?,D,,(V),False
+2000637,object_localization,Примерно какую часть рисунка занимают два человека на скамейке?,D,,A的出现出现出现出现出现出现,False
+1988,nature_relation,Каковы отношения между этими двумя существами в природе?,A,,IEnumerator,False
+3001801,image_scene,Какой из следующих подписей лучше всего описывает это изображение?,D,,我更关注我的意思是你更关注,False
+197,function_reasoning,"Основываясь на изображении, что представляет транспортная инфраструктура Лондона, включая Биг-Бен и транспортные средства?",A,A,A.,True
+1001612,image_style,К какой категории относится это изображение?,C,,"A, B, C, A appears",False
+960,image_topic,Какова основная тема изображения?,C,,В футбольной игре вратарь держит,False
+2000981,celebrity_recognition,Как называется эта река?,D,,A的含义 unclear.,False
+1000570,image_style,Определите художественный стиль этого изображения.,A,,Please let me know if you need to,False
+1917,action_recognition,Какое человеческое поведение описывает эта картина?,D,,1.,False
+1078,image_scene,На изображении показан горный пейзаж или прибрежный пейзаж?,A,,[A]的出现出现出现的,False
+3000967,celebrity_recognition,Где это находится?,D,,Please don't know the image above,False
+1104,attribute_comparison,На картинке два физических макета. Являются ли два квадратных ползунка одного размера?,B,A,A.,False
+3001799,image_scene,Какой из следующих заголовков лучше всего описывает это изображение?,B,,[A],False
+2001148,social_relation,Какое может быть отношение между двумя людьми на этом изображении?,D,,Please nahilalakip nahilalakip nahilalakip nahilalakip nahilalakip nahilalakip nahilalakip,False
+1492,object_localization,В каком углу апельсины?,C,,[A]的出现出现出现出现,False
+2000535,image_emotion,Какое чувство изображено на этой картинке?,B,,[Image],False
+2001796,image_scene,Какой из следующих заголовков лучше всего описывает это изображение?,B,,"A-A, A-A,",False
+1001169,social_relation,Какое отношение может быть между двумя людьми на этом изображении?,B,,Приветствуandoandoandoandoandoando,False
+3001060,image_scene,Какая погода изображена на картинке?,B,A,A.,False
+2001294,attribute_recognition,Какова форма этого объекта?,C,,Estebanbanbanbanbanbanban,False
+1001319,attribute_recognition,Какого цвета этот объект?,A,,"A, where the image is displayed on",False
+569,image_style,Какой художественный стиль очевиден на этом изображении?,C,,"A, A, A, A,",False
+3001702,function_reasoning,Какова функция продемонстрированного объекта?,A,,"a, a, a, a,",False
+2001875,spatial_relationship,В каком направлении находится Чили от Уругвая?,A,,"Приветствия, идуng.",False
+2000284,physical_property_reasoning,Подумайте о магнитной силе между магнитами в каждой паре. Какое из следующих утверждений верно?,B,,A.Może conspicua.,False
+1000776,image_quality,Какое изображение самое яркое?,B,,Please don't know how to navigate,False
+3001798,image_scene,Какой из следующих заголовков лучше всего описывает это изображение?,A,,Приветствия,False
+3001905,action_recognition,Какое человеческое поведение описывает эта картина?,D,,我需要你 menciona la la lacra,False
+1001608,image_style,К какой категории относится это изображение?,B,,"Estetico, где вы можете выбрать项",False
+2001149,social_relation,Какими могут быть отношения между двумя людьми на этом изображении?,D,,MouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapterMouseAdapter,False

@@ -1,0 +1,3 @@
+benchmark,baseline,fine_tuned,n_baseline,n_finetuned,absolute_change_pp
+GQA-ru testdev,0.0,0.355,1000,1000,35.5
+MMBench-ru dev,0.032,0.29,1000,1000,25.8
